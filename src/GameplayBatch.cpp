@@ -4,6 +4,10 @@
 using namespace geode::prelude;
 
 class $modify(GameplayBatchPlayLayer, PlayLayer) {
+    struct Fields {
+        bool practiceBeforeReset = false;
+    };
+
     bool shouldDrawDebugHitboxes() {
         if (Mod::get()->getSettingValue<bool>("show-hitboxes")) return true;
         return PlayLayer::shouldDrawDebugHitboxes();
@@ -21,6 +25,17 @@ class $modify(GameplayBatchPlayLayer, PlayLayer) {
             hide = true;
         }
         PlayLayer::toggleHideAttempts(hide);
+    }
+
+    void resetLevel() {
+        if (Mod::get()->getSettingValue<bool>("confirm-restart") && this->isActive()) {
+            Mod::get()->setSavedValue("67676767_confirm_restart", true);
+        }
+        if (Mod::get()->getSettingValue<bool>("instant-restart")) {
+            this->resetLevelFromStart();
+            return;
+        }
+        PlayLayer::resetLevel();
     }
 
     void togglePracticeMode(bool practiceMode) {

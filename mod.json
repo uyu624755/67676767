@@ -8,7 +8,7 @@
 	},
 	"id": "uyu624755.67676767",
 	"name": "67676767",
-	"version": "v0.6.0",
+	"version": "v0.7.0",
 	"developer": "uyu624755",
 	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
 	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
@@ -93,6 +93,9 @@
 		"instant-restart": { "name": "Instant Restart", "description": "Restarts attempts without transition delay.", "type": "bool", "default": false, "category": "gameplay" },
 		"pause-on-loss": { "name": "Pause On Focus Loss", "description": "Pauses gameplay when the app loses focus.", "type": "bool", "default": false, "category": "universal" },
 		"confirm-restart": { "name": "Confirm Restart", "description": "Requires confirmation before restarting.", "type": "bool", "default": false, "category": "gameplay" },
-		"confirm-quit": { "name": "Confirm Quit", "description": "Requires confirmation before quitting.", "type": "bool", "default": false, "category": "gameplay" }
+		"confirm-quit": { "name": "Confirm Quit", "description": "Requires confirmation before quitting.", "type": "bool", "default": false, "category": "gameplay" },
+		"speedhack": { "name": "Speedhack", "description": "Runtime gameplay time scale.", "type": "float", "default": 1.0, "min": 0.1, "max": 5.0, "category": "gameplay" },
+		"custom-fps": { "name": "Custom FPS", "description": "Targets a custom frame rate.", "type": "float", "default": 60.0, "min": 30.0, "max": 240.0, "category": "gameplay" },
+		"noclip-accuracy": { "name": "Noclip Accuracy", "description": "Tracks would-be deaths while noclip is active.", "type": "bool", "default": false, "category": "hud" }
 	}
 }

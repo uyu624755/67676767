@@ -62,6 +62,9 @@ $on_mod(Loaded) {
         {"pause-on-loss", "Pause On Focus Loss", "Pauses when app loses focus.", ModuleCategory::Universal, "G"},
         {"confirm-restart", "Confirm Restart", "Requires confirmation before restart.", ModuleCategory::Level, "G"},
         {"confirm-quit", "Confirm Quit", "Requires confirmation before quit.", ModuleCategory::Level, "G"},
+        {"speedhack", "Speedhack", "Runtime gameplay time scale.", ModuleCategory::Level, "Q,E,G"},
+        {"custom-fps", "Custom FPS", "Targets a custom frame rate.", ModuleCategory::Level, "Q,E,G"},
+        {"noclip-accuracy", "Noclip Accuracy", "Tracks would-be deaths.", ModuleCategory::Hud, "Q,M,E,G"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -108,5 +111,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.6.0 loaded (GD 2.2091)");
+    log::info("67676767 v0.7.0 loaded (GD 2.2091)");
 }

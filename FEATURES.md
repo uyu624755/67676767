@@ -71,7 +71,7 @@ Phase 0 progress notes (v0.2.0):
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
 | LVL-01 | Noclip (toggle, P1/P2, keybind, NC button) | Q,E,G | 1 | done |
-| LVL-02 | Noclip Accuracy (%) + Noclip Deaths | Q,M,E,G | 1 | todo |
+| LVL-02 | Noclip Accuracy (%) + Noclip Deaths | Q,M,E,G | 1 | doing |
 | LVL-03 | Noclip Limit / Tint on (would-be) death | Q,G | 1 | todo |
 | LVL-04 | Best Run (`start% -> end%`), Best Run label, top-5 runs, decimal %, run info | Q,G | 1 | todo |
 | LVL-05 | Percentage labels: Accurate %, Classic %, Best-in-label, Best Progress / Best Progress-Time | Q,E,G | 1 | todo |
@@ -81,9 +81,9 @@ Phase 0 progress notes (v0.2.0):
 | LVL-09 | StartPos Switcher (buttons + keybinds, current/total, opacity, min/max opacity) | Q,M,E,G | 1 | todo |
 | LVL-10 | Smart StartPos + Startpos UI + sort objects x + legacy switcher (no restart) + always-use-last-startpos option | Q,G | 1 | todo |
 | LVL-11 | Frame Extrapolation (240–2000+ TPS, smooth high-refresh gameplay) | Q,M,G | 1 | todo |
-| LVL-12 | TPS Bypass / FPS Bypass (decimal, unlocked framerate values) | Q,E,G | 1 | todo |
+| LVL-12 | TPS Bypass / FPS Bypass (decimal, unlocked framerate values) | Q,E,G | 1 | doing |
 | LVL-13 | Frame Stepper (forward, backward, multi-step, hold delay on mobile, pause buffering bypass) | E,G | 1 | todo |
-| LVL-14 | Speedhack (gameplay/music toggles, sync audio, presets, music-only) | Q,E,G | 1 | todo |
+| LVL-14 | Speedhack (gameplay/music toggles, sync audio, presets, music-only) | Q,E,G | 1 | doing |
 | LVL-15 | Auto Clicker | Q,E,G | 1 | todo |
 | LVL-16 | Jump Hack | Q,E,G | 1 | todo |
 | LVL-17 | Click Teleport | E | 1 | todo |
