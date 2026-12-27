@@ -14,6 +14,11 @@ class $modify(NoclipPlayLayer, PlayLayer) {
         if (Mod::get()->getSettingValue<bool>("noclip")) {
             m_fields->deathCount++;
             Mod::get()->setSavedValue("67676767_noclip_deaths", m_fields->deathCount);
+
+            int limit = Mod::get()->getSettingValue<int>("noclip-limit");
+            if (limit > 0 && m_fields->deathCount >= limit) {
+                PlayLayer::destroyPlayer(player, object);
+            }
             return;
         }
         PlayLayer::destroyPlayer(player, object);

@@ -250,5 +250,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v1.2.0 loaded (GD 2.2091)");
+    log::info("67676767 v1.2.1 loaded (GD 2.2091)");
 }
