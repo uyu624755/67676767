@@ -8,9 +8,40 @@
 	},
 	"id": "uyu624755.67676767",
 	"name": "67676767",
-	"version": "v0.1.0",
+	"version": "v0.2.0",
 	"developer": "uyu624755",
 	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
 	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
-	"settings": {}
+	"settings": {
+		"open-menu-keybind": {
+			"name": "Open Menu Keybind",
+			"description": "Opens or closes the 67676767 overlay menu.",
+			"type": "keybind",
+			"default": "Tab",
+			"category": "gameplay",
+			"priority": 8008135
+		},
+		"show-floating-button": {
+			"name": "Show Floating Button",
+			"description": "Shows the floating 67676767 button on screen. You can still open the menu with the Open Menu keybind.",
+			"type": "bool",
+			"default": true
+		},
+		"floating-button-scale": {
+			"name": "Floating Button Scale",
+			"description": "Scale of the floating button.",
+			"type": "float",
+			"default": 0.9,
+			"min": 0.4,
+			"max": 1.5
+		},
+		"menu-ui-scale": {
+			"name": "Menu UI Scale",
+			"description": "Scale of the overlay menu panel.",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.6,
+			"max": 1.3
+		}
+	}
 }

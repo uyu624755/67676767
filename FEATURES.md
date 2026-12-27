@@ -29,18 +29,18 @@ Status legend: `todo` / `doing` / `done`.
 
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
-| MENU-01 | Overlay menu with category tabs (Level, HUD/Labels, Cosmetic, Universal, Creator, Shortcuts, ...) | Q,E,G | 0 | todo |
-| MENU-02 | Open menu with keybind (Tab default, remappable) | Q,G,M? | 0 | todo |
-| MENU-03 | Floating button on mobile/iOS (draggable, hide/show, save position) | Q,G | 0 | todo |
-| MENU-04 | Search box + search filters | Q,G | 0 | todo |
-| MENU-05 | Favourites tab | Q | 0 | todo |
-| MENU-06 | Module info / tooltip descriptions | Q | 0 | todo |
+| MENU-01 | Overlay menu with category tabs (Level, HUD/Labels, Cosmetic, Universal, Creator, Shortcuts, ...) | Q,E,G | 0 | done |
+| MENU-02 | Open menu with keybind (Tab default, remappable) | Q,G,M? | 0 | done |
+| MENU-03 | Floating button on mobile/iOS (draggable, hide/show, save position) | Q,G | 0 | doing |
+| MENU-04 | Search box + search filters | Q,G | 0 | done |
+| MENU-05 | Favourites tab | Q | 0 | done |
+| MENU-06 | Module info / tooltip descriptions | Q | 0 | done |
 | MENU-07 | Config profiles (save/load/delete) | Q | 0 | todo |
-| MENU-08 | Direct toggle in overlay, synced with Geode mod settings | Q,E,G | 0 | todo |
+| MENU-08 | Direct toggle in overlay, synced with Geode mod settings | Q,E,G | 0 | done |
 | MENU-09 | Allow dragging / Smooth move button / Save position | Q | 0 | todo |
-| MENU-10 | Button scale, popup UI scale, UI size selection (up to 4K) | Q,G | 0 | todo |
+| MENU-10 | Button scale, popup UI scale, UI size selection (up to 4K) | Q,G | 0 | doing |
 | MENU-11 | Blur background / Gradient BG colours / Extra theme settings | Q | 0 | todo |
-| MENU-12 | Hide button / Button visibility / Disable shortcuts / Disable open-in-level | Q | 0 | todo |
+| MENU-12 | Hide button / Button visibility / Disable shortcuts / Disable open-in-level | Q | 0 | doing |
 | MENU-13 | Menu keybind + module shortcut keybinds (with modifiers, press/release) | Q,E,G | 0 | todo |
 | MENU-14 | Swipe gesture to open menu (mobile) / scrollbars / scroll with arrows | Q,G | 0 | todo |
 | MENU-15 | Android ball-style floating button + gestures | Q | 0 | todo |
@@ -52,6 +52,17 @@ Status legend: `todo` / `doing` / `done`.
 | MENU-21 | Localisation / multi-language UI | Q | 6 | todo |
 | MENU-22 | Extension API for other mods to register modules | Q | 6 | todo |
 | MENU-23 | Floating shortcuts / shortcut packs (ShortcutManager) | Q | 5 | todo |
+
+Phase 0 progress notes (v0.2.0):
+- MENU-01: overlay menu with sidebar filters (All, Favs, Level, HUD, Cosmetic, Universal, Creator, Shortcuts, System).
+- MENU-02: `open-menu-keybind` setting, default Tab, remappable in Geode mod settings.
+- MENU-03: floating button on current scene, show/hide + scale done; drag / save position not yet.
+- MENU-04: search box filtering by name, description, id and category.
+- MENU-05: Favs filter + per-row FAV button stored in mod save data.
+- MENU-06: per-row info button opens an FLAlertLayer with the module description.
+- MENU-08: toggler syncs with a Geode bool setting when one has the module id as key (else saved value); first module `show-floating-button`.
+- MENU-10: `floating-button-scale` and `menu-ui-scale` live settings; UI size selection preset not yet.
+- MENU-12: `show-floating-button` hides/shows the floating button live; disable shortcuts / open-in-level not yet.
 
 ---
 

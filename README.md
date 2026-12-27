@@ -10,7 +10,14 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 ## Status
 
 - v0.1.0: clean scaffold, CI builds all 6 targets (win, macm1, macintel, ios, android32, android64) + merge.
-- Next: `FEATURES.md` feature tree, then Phase 0 in-game menu overlay, then feature phases in priority order.
+- v0.2.0: Phase 0 in-game overlay menu framework.
+  - Full-screen Geode-native overlay (no ImGui), touch-first layout, dark panel with close button, Esc / Android back to close, tap outside to close.
+  - Sidebar filters: All, Favs, Level, HUD, Cosmetic, Universal, Creator, Shortcuts, System.
+  - Search box, module rows with on/off toggler, favourite (FAV) button, info popup.
+  - Module on/off state synced with Geode bool settings when a same-key setting exists, otherwise stored in mod save data.
+  - Floating "67676767" button on the running scene (show/hide, scale), open menu keybind (default Tab, remappable), menu UI scale.
+  - First real module: Show Floating Button (System).
+- Next: Phase 1 Level features (Noclip first), see `FEATURES.md`.
 
 ## Build
 
