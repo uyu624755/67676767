@@ -73,6 +73,18 @@ $on_mod(Loaded) {
         {"stop-triggers-on-death", "Stop Triggers On Death", "Stops trigger processing on death.", ModuleCategory::Level, "Q,E"},
         {"always-show-coins", "Always Show Coins", "Keeps all coins visible.", ModuleCategory::Level, "Q,E,G"},
         {"coin-tracers", "Coin Tracers", "Shows coin tracer targets.", ModuleCategory::Hud, "Q,E,G"},
+        {"custom-object-limit", "Custom Object Limit", "Raises local custom object limits.", ModuleCategory::Creator, "Q,E"},
+        {"slider-limit-bypass", "Slider Limit Bypass", "Removes local slider limits.", ModuleCategory::Creator, "Q,E"},
+        {"hide-editor-ui", "Hide Editor UI", "Hides editor UI locally.", ModuleCategory::Creator, "Q,E"},
+        {"hide-triggers", "Hide Triggers", "Hides trigger objects.", ModuleCategory::Creator, "E"},
+        {"editor-ghost-trail", "Editor Ghost Trail", "Uses ghost trail in editor.", ModuleCategory::Creator, "Q,E"},
+        {"editor-wave-trail", "Editor Wave Trail", "Uses wave trail in editor.", ModuleCategory::Creator, "Q,E"},
+        {"smooth-trail", "Smooth Trail", "Smooths editor trail rendering.", ModuleCategory::Creator, "Q,E"},
+        {"reset-percent-on-save", "Reset Percent On Save", "Resets progress state on save.", ModuleCategory::Creator, "Q,E"},
+        {"toolbox-button-bypass", "Toolbox Button Bypass", "Allows local toolbox controls.", ModuleCategory::Creator, "Q"},
+        {"custom-star-rating", "Custom Star Rating", "Sets local custom star rating.", ModuleCategory::Creator, "Q"},
+        {"default-song-bypass", "Default Song Bypass", "Allows local default-song selection.", ModuleCategory::Creator, "E"},
+        {"practice-music-editor", "Practice Music Hack", "Keeps practice music enabled.", ModuleCategory::Creator, "Q"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -119,5 +131,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.8.1 loaded (GD 2.2091)");
+    log::info("67676767 v0.9.0 loaded (GD 2.2091)");
 }

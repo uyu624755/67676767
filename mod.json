@@ -8,7 +8,7 @@
     },
     "id": "uyu624755.67676767",
     "name": "67676767",
-    "version": "v0.8.1",
+    "version": "v0.9.0",
     "developer": "uyu624755",
     "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
     "tags": [
@@ -447,6 +447,90 @@
             "type": "bool",
             "default": false,
             "category": "hud"
+        },
+        "custom-object-limit": {
+            "name": "Custom Object Limit",
+            "description": "Raises local editor custom object limits.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "slider-limit-bypass": {
+            "name": "Slider Limit Bypass",
+            "description": "Removes local editor slider limits.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "hide-editor-ui": {
+            "name": "Hide Editor UI",
+            "description": "Hides editor UI elements locally.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "hide-triggers": {
+            "name": "Hide Triggers",
+            "description": "Hides trigger objects in editor view.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "editor-ghost-trail": {
+            "name": "Editor Ghost Trail",
+            "description": "Uses ghost trail in editor playback.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "editor-wave-trail": {
+            "name": "Editor Wave Trail",
+            "description": "Uses wave trail in editor playback.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "smooth-trail": {
+            "name": "Smooth Trail",
+            "description": "Smooths editor/player trail rendering.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "reset-percent-on-save": {
+            "name": "Reset Percent On Save",
+            "description": "Resets progress state before save.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "toolbox-button-bypass": {
+            "name": "Toolbox Button Bypass",
+            "description": "Allows local toolbox controls without restrictions.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "custom-star-rating": {
+            "name": "Custom Star Rating",
+            "description": "Sets a local custom star-rating request.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "default-song-bypass": {
+            "name": "Default Song Bypass",
+            "description": "Allows local default-song selection.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "practice-music-editor": {
+            "name": "Practice Music Hack",
+            "description": "Keeps practice music enabled in editor.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
         }
     }
 }
