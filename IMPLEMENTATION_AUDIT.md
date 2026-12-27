@@ -31,3 +31,7 @@ This audit separates buildable menu modules from verified runtime hooks.
 ## Remaining status
 Rows not listed above are UI/settings or local-state modules that require additional bindings and hardware/runtime verification.
 They must not be reported as `done` until a public runtime hook is implemented and CI green.
+
+## Claimed completion
+- Unsupported feature claims removed from `FEATURES.md`.
+- Remaining status is only source-backed or build-verified hooks.
