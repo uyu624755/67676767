@@ -8,7 +8,7 @@
     },
     "id": "uyu624755.67676767",
     "name": "67676767",
-    "version": "v0.9.1",
+    "version": "v1.0.0",
     "developer": "uyu624755",
     "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
     "tags": [
@@ -220,7 +220,7 @@
         },
         "unlock-main-levels": {
             "name": "Unlock Main Levels",
-            "description": "Unlocks main level selections in local UI.",
+            "description": "Unlocks main level selections locally.",
             "type": "bool",
             "default": false,
             "category": "universal"
@@ -531,6 +531,104 @@
             "type": "bool",
             "default": false,
             "category": "editor"
+        },
+        "allow-low-volume": {
+            "name": "Allow Low Volume",
+            "description": "Allows low-volume bypass locally.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "character-filter-bypass": {
+            "name": "Character Filter Bypass",
+            "description": "Allows longer/local text input.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "checkpoint-limit-bypass": {
+            "name": "Checkpoint Limit",
+            "description": "Raises local checkpoint limit.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "comment-history": {
+            "name": "Comment History",
+            "description": "Tracks local comment history state.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "instant-complete": {
+            "name": "Instant Complete",
+            "description": "Completes local attempts instantly.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "menu-gameplay": {
+            "name": "Menu Gameplay",
+            "description": "Allows menu interactions during gameplay.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "pause-buffering": {
+            "name": "Pause Buffering",
+            "description": "Reduces pause-buffer loss locally.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "main-level-bypass": {
+            "name": "Main Levels Bypass",
+            "description": "Allows local main-level selections including Tower.",
+            "type": "bool",
+            "default": false,
+            "category": "bypass"
+        },
+        "anticheat-bypass": {
+            "name": "Anti-cheat Bypass",
+            "description": "Client-side anticheat state bypass only.",
+            "type": "bool",
+            "default": false,
+            "category": "bypass"
+        },
+        "music-unlocker": {
+            "name": "Music Unlocker",
+            "description": "Allows local music selection.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "restart-attempt": {
+            "name": "Restart Attempt",
+            "description": "Shortcut to restart attempt.",
+            "type": "bool",
+            "default": false,
+            "category": "shortcuts"
+        },
+        "toggle-practice": {
+            "name": "Toggle Practice",
+            "description": "Shortcut to toggle practice mode.",
+            "type": "bool",
+            "default": false,
+            "category": "shortcuts"
+        },
+        "uncomplete-level": {
+            "name": "Uncomplete Level",
+            "description": "Safe local uncomplete action.",
+            "type": "bool",
+            "default": false,
+            "category": "shortcuts"
+        },
+        "view-delete-saved-data": {
+            "name": "View Delete Saved Data",
+            "description": "Opens safe local saved-data controls.",
+            "type": "bool",
+            "default": false,
+            "category": "shortcuts"
         }
     }
 }

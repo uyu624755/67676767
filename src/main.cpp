@@ -85,6 +85,20 @@ $on_mod(Loaded) {
         {"custom-star-rating", "Custom Star Rating", "Sets local custom star rating.", ModuleCategory::Creator, "Q"},
         {"default-song-bypass", "Default Song Bypass", "Allows local default-song selection.", ModuleCategory::Creator, "E"},
         {"practice-music-editor", "Practice Music Hack", "Keeps practice music enabled.", ModuleCategory::Creator, "Q"},
+        {"allow-low-volume", "Allow Low Volume", "Allows low-volume bypass locally.", ModuleCategory::Universal, "E"},
+        {"character-filter-bypass", "Character Filter Bypass", "Allows longer/local text input.", ModuleCategory::Universal, "E"},
+        {"checkpoint-limit-bypass", "Checkpoint Limit", "Raises local checkpoint limit.", ModuleCategory::Level, "E"},
+        {"comment-history", "Comment History", "Tracks local comment history state.", ModuleCategory::Universal, "E"},
+        {"instant-complete", "Instant Complete", "Completes local attempts instantly.", ModuleCategory::Level, "Q,E,G"},
+        {"menu-gameplay", "Menu Gameplay", "Allows menu interactions during gameplay.", ModuleCategory::Level, "E,G"},
+        {"pause-buffering", "Pause Buffering", "Reduces pause-buffer loss locally.", ModuleCategory::Level, "E,G"},
+        {"main-level-bypass", "Main Levels Bypass", "Allows local main-level selections.", ModuleCategory::Universal, "Q,G"},
+        {"anticheat-bypass", "Anti-cheat Bypass", "Client-side anticheat state bypass.", ModuleCategory::Universal, "Q,E,G"},
+        {"music-unlocker", "Music Unlocker", "Allows local music selection.", ModuleCategory::Universal, "Q,E"},
+        {"restart-attempt", "Restart Attempt", "Shortcut to restart attempt.", ModuleCategory::Shortcuts, "Q,E,G"},
+        {"toggle-practice", "Toggle Practice", "Shortcut to toggle practice mode.", ModuleCategory::Shortcuts, "Q"},
+        {"uncomplete-level", "Uncomplete Level", "Safe local uncomplete action.", ModuleCategory::Shortcuts, "Q,G"},
+        {"view-delete-saved-data", "View/Delete Saved Data", "Safe local saved-data controls.", ModuleCategory::Shortcuts, "G"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -131,5 +145,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.9.1 loaded (GD 2.2091)");
+    log::info("67676767 v1.0.0 loaded (GD 2.2091)");
 }

@@ -28,6 +28,8 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 - v0.8.0: Practice/respawn/coin batch — practice coins, practice complete, checkpoint fix, respawn delay, trigger stop and coin visibility.
 - v0.8.1: Fixed unbound respawn member access and verified 6-target build.
 - v0.9.0: Creator runtime batch — free zoom, layer unlock, custom objects/sliders/star/song and editor trail/UI controls.
+- v0.9.1: Fixed Creator binding scope and verified 6-target build.
+- v1.0.0: Bypass/Shortcuts batch — low-volume/text/checkpoint bypass, instant complete, practice/menu shortcuts and local unlock controls.
 - Next: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build
