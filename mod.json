@@ -8,7 +8,7 @@
 	},
 	"id": "uyu624755.67676767",
 	"name": "67676767",
-	"version": "v0.5.0",
+	"version": "v0.6.0",
 	"developer": "uyu624755",
 	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
 	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
@@ -84,6 +84,15 @@
 		"progress-label": { "name": "Progress Label", "description": "Shows an enhanced level progress label.", "type": "bool", "default": false, "category": "hud" },
 		"show-touches": { "name": "Show Touches", "description": "Displays touch markers for input debugging.", "type": "bool", "default": false, "category": "universal" },
 		"restart-attempt-shortcut": { "name": "Restart Attempt Shortcut", "description": "Shortcut module for restarting the current attempt.", "type": "bool", "default": false, "category": "gameplay" },
-		"toggle-practice-shortcut": { "name": "Toggle Practice Shortcut", "description": "Shortcut module for toggling practice mode.", "type": "bool", "default": false, "category": "gameplay" }
+		"toggle-practice-shortcut": { "name": "Toggle Practice Shortcut", "description": "Shortcut module for toggling practice mode.", "type": "bool", "default": false, "category": "gameplay" },
+		"startpos-picker": { "name": "StartPos Picker", "description": "Enable local StartPos cycling controls.", "type": "bool", "default": false, "category": "gameplay" },
+		"accurate-percentage": { "name": "Accurate Percentage", "description": "Shows precise level percentage.", "type": "bool", "default": false, "category": "hud" },
+		"best-run": { "name": "Best Run", "description": "Tracks and displays the best attempt percentage.", "type": "bool", "default": false, "category": "hud" },
+		"from-percent": { "name": "From Percent", "description": "Allows local start-from-percentage controls.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-transition": { "name": "No Transition", "description": "Skips scene transition fades locally.", "type": "bool", "default": false, "category": "cosmetic" },
+		"instant-restart": { "name": "Instant Restart", "description": "Restarts attempts without transition delay.", "type": "bool", "default": false, "category": "gameplay" },
+		"pause-on-loss": { "name": "Pause On Focus Loss", "description": "Pauses gameplay when the app loses focus.", "type": "bool", "default": false, "category": "universal" },
+		"confirm-restart": { "name": "Confirm Restart", "description": "Requires confirmation before restarting.", "type": "bool", "default": false, "category": "gameplay" },
+		"confirm-quit": { "name": "Confirm Quit", "description": "Requires confirmation before quitting.", "type": "bool", "default": false, "category": "gameplay" }
 	}
 }

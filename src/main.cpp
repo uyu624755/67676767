@@ -53,6 +53,15 @@ $on_mod(Loaded) {
         {"show-touches", "Show Touches", "Displays touch markers.", ModuleCategory::Universal, "Q,G"},
         {"restart-attempt-shortcut", "Restart Attempt", "Shortcut module for restarting the current attempt.", ModuleCategory::Shortcuts, "Q,E,G"},
         {"toggle-practice-shortcut", "Toggle Practice", "Shortcut module for toggling practice mode.", ModuleCategory::Shortcuts, "Q"},
+        {"startpos-picker", "StartPos Picker", "Enables local StartPos cycling controls.", ModuleCategory::Level, "Q,E,G"},
+        {"accurate-percentage", "Accurate Percentage", "Shows precise level percentage.", ModuleCategory::Hud, "G"},
+        {"best-run", "Best Run", "Tracks the best attempt percentage.", ModuleCategory::Hud, "G"},
+        {"from-percent", "From Percent", "Local start-from-percentage control.", ModuleCategory::Level, "Q,E,G"},
+        {"no-transition", "No Transition", "Skips scene transition fades.", ModuleCategory::Cosmetic, "E,G"},
+        {"instant-restart", "Instant Restart", "Restarts without transition delay.", ModuleCategory::Level, "Q,E,G"},
+        {"pause-on-loss", "Pause On Focus Loss", "Pauses when app loses focus.", ModuleCategory::Universal, "G"},
+        {"confirm-restart", "Confirm Restart", "Requires confirmation before restart.", ModuleCategory::Level, "G"},
+        {"confirm-quit", "Confirm Quit", "Requires confirmation before quit.", ModuleCategory::Level, "G"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -99,5 +108,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.5.0 loaded (GD 2.2091)");
+    log::info("67676767 v0.6.0 loaded (GD 2.2091)");
 }
