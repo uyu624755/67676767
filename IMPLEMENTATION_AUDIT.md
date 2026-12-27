@@ -19,6 +19,11 @@ This audit separates buildable menu modules from verified runtime hooks.
 - SYS-01/02 / Replay and macro frame capture foundation: `src/HeavySystems.cpp`.
 - Menu framework / settings / overlay / floating button: verified in source and CI.
 
+- LVL-23 / Force Platformer: src/VerifiedGameplayBatch.cpp — togglePlatformerMode override.
+- LVL-39 / Legacy Reverse Physics: src/VerifiedGameplayBatch.cpp — reverseDirection override.
+- COS-08 / No Circles: src/VerifiedGameplayBatch.cpp — circleWaveWillBeRemoved override.
+- COS-09 / No Lightning: src/VerifiedGameplayBatch.cpp — lightningFlash overload overrides.
+
 ## Remaining status
 Rows not listed above are UI/settings or local-state modules that require additional bindings and hardware/runtime verification.
 They must not be reported as `done` until a public runtime hook is implemented and CI green.
