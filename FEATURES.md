@@ -54,21 +54,13 @@ Phase 0 progress notes (v0.2.0):
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
 | LVL-01 | Noclip (toggle, P1/P2, keybind, NC button) | Q,E,G | 1 | done |
-| LVL-03 | Noclip Limit / Tint on (would-be) death | Q,G | 1 | done |
 | LVL-06 | Show Hitboxes (player, hazards, solids, passables, interactables, fill, opacity) | Q,M,E,G | 1 | done |
-| LVL-09 | StartPos Switcher (buttons + keybinds, current/total, opacity, min/max opacity) | Q,M,E,G | 1 | done |
-| LVL-10 | Smart StartPos + Startpos UI + sort objects x + legacy switcher (no restart) + always-use-last-startpos option | Q,G | 1 | done |
 | LVL-12 | TPS Bypass / FPS Bypass (decimal, unlocked framerate values) | Q,E,G | 1 | done |
 | LVL-14 | Speedhack (gameplay/music toggles, sync audio, presets, music-only) | Q,E,G | 1 | done |
-| LVL-24 | Freeze Attempts / Hide Attempts | Q,E,G | 1 | done |
 | LVL-25 | Auto Practice Mode | Q,E | 1 | done |
-| LVL-26 | Practice Fix | E,G | 1 | done |
 | LVL-27 | Practice Coins | E | 1 | done |
 | LVL-28 | Practice Complete / 0% Practice Complete | Q,G,E(ZeroPercentPractice) | 1 | done |
 | LVL-29 | Checkpoint Fix | Q | 1 | done |
-| LVL-33 | Stop Triggers On Death | Q,E | 1 | done |
-| LVL-36 | Coin Tracers / Always Show Coins / Auto Collect+Pickup Coins | Q,E,G | 1 | done |
-| LVL-39 | Legacy Reverse Physics | E | 1 | done |
 | LVL-43 | Fast Complete / Instant Complete | Q,E,G | 1 | done |
 
 ---
@@ -77,11 +69,8 @@ Phase 0 progress notes (v0.2.0):
 
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
-| HUD-03 | FPS Counter label | G | 2 | done |
 | HUD-04 | CPS Counter label (P1/P2/Both, colouring) | G | 2 | done |
 | HUD-06 | Death Counter label | G | 2 | done |
-| HUD-07 | Session Time / Run Time label | G | 2 | done |
-| HUD-09 | Progress label (customisable decimals) / Best Progress / Best Progress-Time | G | 2 | done |
 
 ---
 
@@ -93,10 +82,8 @@ Phase 0 progress notes (v0.2.0):
 | COS-06 | No Particles (Classic) / No Particles (Advanced) | Q,E | 3 | done |
 | COS-08 | No Circles / High Quality Circles | Q | 3 | done |
 | COS-09 | No Lightning / No Portal Lightning | Q,E | 3 | done |
-| COS-10 | No Orb Pulse / No Wave Pulse / Pulse Size | Q,G | 3 | done |
 | COS-14 | No Vehicle Particles / No Ghost Trail / No Trail | E | 3 | done |
 | COS-18 | No Camera Shake | Q,G | 3 | done |
-| UNI-03 | Pitch Shifter (semitones ±24/±72) | Q,E,G | 3 | done |
 
 ---
 
@@ -118,7 +105,6 @@ Phase 0 progress notes (v0.2.0):
 | BYP-09 | Unlock Main Levels | E | 5 | done |
 | BYP-10 | Unlock Shops | E | 5 | done |
 | BYP-11 | Unlock Vaults | E | 5 | done |
-| BYP-12 | Main Levels Bypass (incl. The Tower) | Q,G | 5 | done |
 
 ---
 
@@ -126,8 +112,6 @@ Phase 0 progress notes (v0.2.0):
 
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
-| SYS-01 | Replay Engine / Bot v4: record, replay, Practice Fix, Continue mode, accuracy/velocity fix, ignore inputs, import/delete, keybinds | Q Macro/GDR, E Bot, G Replay Engine | 6 | done |
-| SYS-02 | Macro Editor + Macro Merger + Macro Search + Macro Buff + macros from editor | E,G,Q | 6 | done |
 
 ---
 

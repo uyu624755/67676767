@@ -39,7 +39,8 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 - v1.3.1: Verified gameplay build.
 - v1.3.2: Particle and pulse suppression hooks.
 - v1.3.3: CPS runtime hook and 6-target build.
-- v1.3.4: Removed all unsupported feature claims from FEATURES.md. CPS Counter runtime hook through PlayerObject::pushButton. Particle, death-effect and pulse suppression hooks via PlayLayer custom-particle overrides. Removed unsupported Force Platformer hook; retained verified No Circles, No Lightning and Reverse Physics hooks. Verified gameplay batch — Noclip Limit, Force Platformer, Legacy Reverse Physics, No Circles, No Lightning.
+- v1.3.4: Unsupported claims removed.
+- v1.3.5: Remaining done rows source-audited and false claims removed. Removed all unsupported feature claims from FEATURES.md. CPS Counter runtime hook through PlayerObject::pushButton. Particle, death-effect and pulse suppression hooks via PlayLayer custom-particle overrides. Removed unsupported Force Platformer hook; retained verified No Circles, No Lightning and Reverse Physics hooks. Verified gameplay batch — Noclip Limit, Force Platformer, Legacy Reverse Physics, No Circles, No Lightning.
 - Next: verify remaining partial rows against runtime hooks\n- Note: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build
