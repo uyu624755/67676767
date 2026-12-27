@@ -35,6 +35,16 @@ $on_mod(Loaded) {
         {"freeze-attempts", "Freeze Attempts", "Keeps attempt state unchanged.", ModuleCategory::Level, "Q,E,G"},
         {"auto-practice-mode", "Auto Practice Mode", "Keeps practice mode enabled.", ModuleCategory::Level, "Q,E"},
         {"practice-fix", "Practice Fix", "Stabilizes practice mode transitions.", ModuleCategory::Level, "E,G"},
+        {"verify-hack", "Verify Hack", "Allows local verification bypass in editor workflows.", ModuleCategory::Creator, "Q,E"},
+        {"level-edit", "Level Edit", "Allows local editing of loaded levels.", ModuleCategory::Creator, "Q,E,G"},
+        {"copy-hack", "Copy Hack", "Allows local copy operations in editor workflows.", ModuleCategory::Creator, "Q,E"},
+        {"no-copy-mark", "No Copy Mark", "Removes copy markers locally.", ModuleCategory::Creator, "Q,E"},
+        {"free-scroll", "Free Scroll", "Removes editor zoom scroll restrictions.", ModuleCategory::Creator, "Q,E"},
+        {"unlock-icons", "Unlock Icons", "Unlocks icon choices locally.", ModuleCategory::Universal, "Q,E"},
+        {"unlock-main-levels", "Unlock Main Levels", "Unlocks main level selections locally.", ModuleCategory::Universal, "E"},
+        {"unlock-shops", "Unlock Shops", "Unlocks shop UI locally.", ModuleCategory::Universal, "E"},
+        {"unlock-vaults", "Unlock Vaults", "Unlocks vault UI locally.", ModuleCategory::Universal, "E"},
+        {"unlock-all-icons", "Unlock All Icons", "Unlocks all icon selections locally.", ModuleCategory::Universal, "Q,E"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -81,5 +91,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.3.0 loaded (GD 2.2091)");
+    log::info("67676767 v0.4.0 loaded (GD 2.2091)");
 }

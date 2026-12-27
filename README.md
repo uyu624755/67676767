@@ -19,7 +19,9 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
   - First real module: Show Floating Button (System).
 - v0.2.1: LVL-01 Noclip for P1/P2; playable overlay toggle synced to the `noclip` setting.
 - v0.2.2: cosmetic batch — no camera shake, no trail, no ghost trail, hide practice attempts UI, and player visibility hooks.
-- Next: Phase 1 remaining Level features, see `FEATURES.md`.
+- v0.3.0: Practice and hitbox batch — hitbox drawing/trails, attempt UI, Auto Practice, Practice Fix.
+- v0.4.0: Creator/bypass batch — local editor free-scroll/verify/edit/copy switches and icon/main-level unlock choices.
+- Next: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build
 

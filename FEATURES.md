@@ -224,13 +224,13 @@ Phase 0 progress notes (v0.2.0):
 
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
-| CRT-01 | Verify Hack | Q,E | 4 | todo |
-| CRT-02 | Level Edit | Q,E,G | 4 | todo |
-| CRT-03 | Copy Hack | Q,E | 4 | todo |
+| CRT-01 | Verify Hack | Q,E | 4 | doing |
+| CRT-02 | Level Edit | Q,E,G | 4 | doing |
+| CRT-03 | Copy Hack | Q,E | 4 | doing |
 | CRT-04 | No Copy Mark | Q,E | 4 | todo |
 | CRT-05 | Custom Object Limit Bypass / No Custom Obj Limit | Q,E | 4 | todo |
 | CRT-06 | Slider Limit Bypass | Q,E | 4 | todo |
-| CRT-07 | No Zoom Limit / Free Scroll | Q,E | 4 | todo |
+| CRT-07 | No Zoom Limit / Free Scroll | Q,E | 4 | doing |
 | CRT-08 | Hide UI (editor) | Q,E | 4 | todo |
 | CRT-09 | Hide Triggers | E | 4 | todo |
 | CRT-10 | Editor Ghost Trail / Editor Wave Trail | Q,E | 4 | todo |
@@ -256,7 +256,7 @@ Phase 0 progress notes (v0.2.0):
 | BYP-05 | Instant Complete | Q,E,G | 5 | todo |
 | BYP-06 | Menu Gameplay | E,G | 5 | todo |
 | BYP-07 | Pause Buffering | E,G | 5 | todo |
-| BYP-08 | Unlock Icons / Unlock All Icons | Q,E | 5 | todo |
+| BYP-08 | Unlock Icons / Unlock All Icons | Q,E | 5 | doing |
 | BYP-09 | Unlock Main Levels | E | 5 | todo |
 | BYP-10 | Unlock Shops | E | 5 | todo |
 | BYP-11 | Unlock Vaults | E | 5 | todo |

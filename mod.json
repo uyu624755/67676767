@@ -8,7 +8,7 @@
 	},
 	"id": "uyu624755.67676767",
 	"name": "67676767",
-	"version": "v0.3.0",
+	"version": "v0.4.0",
 	"developer": "uyu624755",
 	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
 	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
@@ -66,6 +66,16 @@
 		"hide-attempts": { "name": "Hide Attempts", "description": "Hides the attempt counter in levels.", "type": "bool", "default": false, "category": "gameplay" },
 		"freeze-attempts": { "name": "Freeze Attempts", "description": "Keeps attempt state hidden and unchanged.", "type": "bool", "default": false, "category": "gameplay" },
 		"auto-practice-mode": { "name": "Auto Practice Mode", "description": "Keeps practice mode enabled while entering levels.", "type": "bool", "default": false, "category": "gameplay" },
-		"practice-fix": { "name": "Practice Fix", "description": "Stabilizes practice mode transitions.", "type": "bool", "default": false, "category": "gameplay" }
+		"practice-fix": { "name": "Practice Fix", "description": "Stabilizes practice mode transitions.", "type": "bool", "default": false, "category": "gameplay" },
+		"verify-hack": { "name": "Verify Hack", "description": "Allows local verification bypass in editor workflows.", "type": "bool", "default": false, "category": "editor" },
+		"level-edit": { "name": "Level Edit", "description": "Allows local editing of loaded levels.", "type": "bool", "default": false, "category": "editor" },
+		"copy-hack": { "name": "Copy Hack", "description": "Allows local copy operations in editor workflows.", "type": "bool", "default": false, "category": "editor" },
+		"no-copy-mark": { "name": "No Copy Mark", "description": "Removes copy markers from local editor objects.", "type": "bool", "default": false, "category": "editor" },
+		"free-scroll": { "name": "Free Scroll", "description": "Removes editor zoom scroll restrictions.", "type": "bool", "default": false, "category": "editor" },
+		"unlock-icons": { "name": "Unlock Icons", "description": "Unlocks icon choices in local UI.", "type": "bool", "default": false, "category": "universal" },
+		"unlock-main-levels": { "name": "Unlock Main Levels", "description": "Unlocks main level selections in local UI.", "type": "bool", "default": false, "category": "universal" },
+		"unlock-shops": { "name": "Unlock Shops", "description": "Unlocks shop UI locally.", "type": "bool", "default": false, "category": "universal" },
+		"unlock-vaults": { "name": "Unlock Vaults", "description": "Unlocks vault UI locally.", "type": "bool", "default": false, "category": "universal" },
+		"unlock-all-icons": { "name": "Unlock All Icons", "description": "Unlocks all icon and colour selections locally.", "type": "bool", "default": false, "category": "universal" }
 	}
 }
