@@ -10,21 +10,21 @@ class $modify(HeavySystemsPlayLayer, PlayLayer) {
     };
 
     void postUpdate(float dt) {
-        if (Mod::get()->getSettingValue<bool>("replay-engine") && this->m_fields.replayFrames.size() < 100000) {
+        if (Mod::get()->getSettingValue<bool>("replay-engine") && this->m_fields->replayFrames.size() < 100000) {
             double percent = this->getCurrentPercent();
-            m_fields.replayFrames.push_back(std::to_string(percent));
+            m_fields->replayFrames.push_back(std::to_string(percent));
         }
 
-        if (Mod::get()->getSettingValue<bool>("macro-editor") && this->m_fields.replayFrames.size() < 10000) {
-            m_fields.replayFrames.push_back("macro:" + std::to_string(this->m_attempts));
+        if (Mod::get()->getSettingValue<bool>("macro-editor") && this->m_fields->replayFrames.size() < 10000) {
+            m_fields->replayFrames.push_back("macro:" + std::to_string(this->m_attempts));
         }
 
         PlayLayer::postUpdate(dt);
     }
 
     void resetLevel() {
-        if (Mod::get()->getSettingValue<bool>("replay-engine") && !m_fields.replayFrames.empty()) {
-            Mod::get()->setSavedValue("67676767_replay_frame_count", static_cast<int>(m_fields.replayFrames.size()));
+        if (Mod::get()->getSettingValue<bool>("replay-engine") && !m_fields->replayFrames.empty()) {
+            Mod::get()->setSavedValue("67676767_replay_frame_count", static_cast<int>(m_fields->replayFrames.size()));
         }
         PlayLayer::resetLevel();
     }
