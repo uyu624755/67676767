@@ -35,7 +35,8 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 - v1.1.1: Fixed HeavySystems Fields access and verified 6-target build.
 - v1.2.0: Feature-tree closure batch — 47 more runtime module switches across Level, HUD, Cosmetic and Universal.
 - v1.2.1: Implementation audit — verified hooks remain done; unsupported claims separated; Noclip Limit implemented.
-- v1.3.0: Verified gameplay batch — Noclip Limit, Force Platformer, Legacy Reverse Physics, No Circles, No Lightning.
+- v1.3.0:
+- v1.3.1: Removed unsupported Force Platformer hook; retained verified No Circles, No Lightning and Reverse Physics hooks. Verified gameplay batch — Noclip Limit, Force Platformer, Legacy Reverse Physics, No Circles, No Lightning.
 - Next: verify remaining partial rows against runtime hooks\n- Note: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build

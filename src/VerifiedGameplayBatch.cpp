@@ -22,10 +22,6 @@ class $modify(VerifiedGameplayBatch, PlayLayer) {
         PlayLayer::circleWaveWillBeRemoved(circleWave);
     }
 
-    void togglePlatformerMode(bool platformer) {
-        if (Mod::get()->getSettingValue<bool>("force-platformer")) platformer = true;
-        PlayLayer::togglePlatformerMode(platformer);
-    }
 
     void reverseDirection(EffectGameObject* object) {
         if (Mod::get()->getSettingValue<bool>("legacy-physics")) {

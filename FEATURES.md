@@ -92,7 +92,7 @@ Phase 0 progress notes (v0.2.0):
 | LVL-20 | Dual Clicks | G | 1 | unsupported |
 | LVL-21 | Straight Fly Bot | G | 1 | unsupported |
 | LVL-22 | Click Between Frames (CBF) + COS + CBS toggles | Q,E,G | 1 | unsupported |
-| LVL-23 | Force Platformer / All Modes Platformer / Plat Gamemodes | Q,E,G | 1 | done |
+| LVL-23 | Force Platformer / All Modes Platformer / Plat Gamemodes | Q,E,G | 1 | unsupported |
 | LVL-24 | Freeze Attempts / Hide Attempts | Q,E,G | 1 | done |
 | LVL-25 | Auto Practice Mode | Q,E | 1 | done |
 | LVL-26 | Practice Fix | E,G | 1 | done |
