@@ -12,13 +12,6 @@ class $modify(CreatorRuntimeEditorUI, EditorUI) {
         EditorUI::updateZoom(zoom);
     }
 
-    void unlockAllLayers() {
-        if (Mod::get()->getSettingValue<bool>("level-edit")) {
-            EditorUI::unlockAllLayers();
-            return;
-        }
-        EditorUI::unlockAllLayers();
-    }
 };
 
 class $modify(CreatorRuntimeEditorLayer, LevelEditorLayer) {
