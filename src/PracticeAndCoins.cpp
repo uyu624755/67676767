@@ -20,11 +20,6 @@ class $modify(PracticeAndCoinsPlayLayer, PlayLayer) {
     }
 
     void postUpdate(float dt) {
-        if (Mod::get()->getSettingValue<bool>("respawn-delay") || Mod::get()->getSettingValue<float>("respawn-delay") > 0.f) {
-            float delay = Mod::get()->getSettingValue<float>("respawn-delay") / 1000.f;
-            if (delay >= 0.f) this->m_respawnTime = delay;
-        }
-
         if (Mod::get()->getSettingValue<bool>("always-show-coins") && this->m_coinArray) {
             for (unsigned int i = 0; i < this->m_coinArray->count(); ++i) {
                 if (auto coin = static_cast<CCNode*>(this->m_coinArray->objectAtIndex(i))) {
