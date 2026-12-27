@@ -13,5 +13,7 @@
 - CRT-07/14/15
 - BYP-08/09/10/11
 
+- LVL-13 / Frame Stepper: src/GameplayBatch.cpp — postUpdate freeze hook.
+
 ## Verification policy
 No feature may be marked done without source hook evidence plus 6-target CI.

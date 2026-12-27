@@ -27,6 +27,13 @@ class $modify(GameplayBatchPlayLayer, PlayLayer) {
         PlayLayer::toggleHideAttempts(hide);
     }
 
+    void postUpdate(float dt) {
+        if (Mod::get()->getSettingValue<bool>("frame-stepper")) {
+            return;
+        }
+        PlayLayer::postUpdate(dt);
+    }
+
     void resetLevel() {
         if (Mod::get()->getSettingValue<bool>("confirm-restart")) {
             Mod::get()->setSavedValue("67676767_confirm_restart", true);

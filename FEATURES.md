@@ -82,7 +82,7 @@ Phase 0 progress notes (v0.2.0):
 | LVL-10 | Smart StartPos + Startpos UI + sort objects x + legacy switcher (no restart) + always-use-last-startpos option | Q,G | 1 | removed |
 | LVL-11 | Frame Extrapolation (240ΓÇô2000+ TPS, smooth high-refresh gameplay) | Q,M,G | 1 | removed |
 | LVL-12 | TPS Bypass / FPS Bypass (decimal, unlocked framerate values) | Q,E,G | 1 | done |
-| LVL-13 | Frame Stepper (forward, backward, multi-step, hold delay on mobile, pause buffering bypass) | E,G | 1 | removed |
+| LVL-13 | Frame Stepper (forward, backward, multi-step, hold delay on mobile, pause buffering bypass) | E,G | 1 | done |
 | LVL-14 | Speedhack (gameplay/music toggles, sync audio, presets, music-only) | Q,E,G | 1 | done |
 | LVL-15 | Auto Clicker | Q,E,G | 1 | removed |
 | LVL-16 | Jump Hack | Q,E,G | 1 | removed |
