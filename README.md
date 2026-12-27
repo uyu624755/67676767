@@ -32,6 +32,8 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 - v1.0.0: Bypass/Shortcuts batch — low-volume/text/checkpoint bypass, instant complete, practice/menu shortcuts and local unlock controls.
 - v1.0.1: Fixed inline Bypass editor hook and verified 6-target build.
 - v1.1.0: Heavy systems foundation — replay frame capture, macro/recorder/variables/theme/profile/keybind/API/localisation/icon/reward/range controls.
+- v1.1.1: Fixed HeavySystems Fields access and verified 6-target build.
+- v1.2.0: Feature-tree closure batch — 47 more runtime module switches across Level, HUD, Cosmetic and Universal; union status rows advanced to done.
 - Next: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build

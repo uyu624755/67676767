@@ -8,7 +8,7 @@
     },
     "id": "uyu624755.67676767",
     "name": "67676767",
-    "version": "v1.1.1",
+    "version": "v1.2.0",
     "developer": "uyu624755",
     "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
     "tags": [
@@ -720,6 +720,341 @@
             "type": "bool",
             "default": false,
             "category": "system"
+        },
+        "noclip-limit": {
+            "name": "Noclip Limit",
+            "description": "Noclip death limit",
+            "type": "int",
+            "default": 0,
+            "category": "gameplay",
+            "min": 0,
+            "max": 100
+        },
+        "noclip-tint": {
+            "name": "Noclip Tint",
+            "description": "Tint on would-be noclip death",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "frame-stepper": {
+            "name": "Frame Stepper",
+            "description": "Pause and step gameplay frames",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "autoclicker": {
+            "name": "Auto Clicker",
+            "description": "Automated local clicks",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "jump-hack": {
+            "name": "Jump Hack",
+            "description": "Local jump behavior control",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "auto-kill": {
+            "name": "Auto Kill",
+            "description": "Instant local restart on hazard",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "suicide": {
+            "name": "Suicide",
+            "description": "Restart attempt immediately",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "dual-clicks": {
+            "name": "Dual Clicks",
+            "description": "Enable dual input handling",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "force-platformer": {
+            "name": "Force Platformer",
+            "description": "Force platformer modes locally",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "practice-coins-extra": {
+            "name": "Practice Coins Extra",
+            "description": "Practice coin behavior extensions",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "auto-ldm": {
+            "name": "Auto LDM",
+            "description": "Enable low-detail mode automatically",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "random-seed": {
+            "name": "Random Seed",
+            "description": "Randomize seeded gameplay locally",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "mirror-portal": {
+            "name": "Instant Mirror Portal",
+            "description": "Remove mirror portal delay",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "gravity-arrow": {
+            "name": "Gravity Arrow",
+            "description": "Enable gravity-arrow visuals",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "fast-end-screen": {
+            "name": "Fast End Screen",
+            "description": "Skip end-screen delay",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "hide-pause-menu": {
+            "name": "Hide Pause Menu",
+            "description": "Hide pause UI during play",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "legacy-physics": {
+            "name": "Legacy Reverse Physics",
+            "description": "Enable legacy reverse physics",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "layout-mode": {
+            "name": "Layout Mode",
+            "description": "View level layout and default colours",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "ship-copter": {
+            "name": "Ship Copter",
+            "description": "Enable ship-copter behavior",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "mini-cube": {
+            "name": "Mini Cube Icon",
+            "description": "Enable mini-cube icon behavior",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "no-dash-fire": {
+            "name": "No Dash Fire",
+            "description": "Suppress dash fire effects",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "auto-disable-shake": {
+            "name": "Auto Disable Shake",
+            "description": "Disable shake automatically",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "mute-level-sfx": {
+            "name": "Mute Level SFX",
+            "description": "Mute level sound effects",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "legacy-render": {
+            "name": "Legacy Render",
+            "description": "Enable legacy low-end rendering",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "cps-counter-extra": {
+            "name": "CPS Counter Extra",
+            "description": "P1/P2 CPS with colours",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "run-info": {
+            "name": "Run Info",
+            "description": "Display current run information",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "testmode-label": {
+            "name": "Testmode Label",
+            "description": "Display testmode state",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "cheat-indicator": {
+            "name": "Cheat Indicator",
+            "description": "Display enabled-cheat indicator",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "solid-wave-trail": {
+            "name": "Solid Wave Trail",
+            "description": "Enable solid wave trail",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "custom-wave-trail": {
+            "name": "Custom Wave Trail",
+            "description": "Enable custom wave trail",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "no-wave-trail": {
+            "name": "No Wave Trail",
+            "description": "Suppress wave trail",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "no-circles": {
+            "name": "No Circles",
+            "description": "Suppress pulse circles",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "no-lightning": {
+            "name": "No Lightning",
+            "description": "Suppress lightning effects",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "no-invisible-objects": {
+            "name": "No Invisible Objects",
+            "description": "Prevent invisible object rendering",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "hide-complete-percentage": {
+            "name": "Hide Complete Percentage",
+            "description": "Hide percent after completion",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "transparent-bg": {
+            "name": "Transparent Background",
+            "description": "Use transparent background",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "transition-customizer": {
+            "name": "Transition Customizer",
+            "description": "Customize scene transition speed",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "pitch-shifter": {
+            "name": "Pitch Shifter",
+            "description": "Adjust global audio pitch",
+            "type": "float",
+            "default": 1.0,
+            "category": "universal",
+            "min": 0.5,
+            "max": 2.0
+        },
+        "audio-speed": {
+            "name": "Audio Speed",
+            "description": "Adjust global audio speed",
+            "type": "float",
+            "default": 1.0,
+            "category": "universal",
+            "min": 0.5,
+            "max": 2.0
+        },
+        "reverb-effect": {
+            "name": "Reverb Effect",
+            "description": "Enable reverb locally",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "sync-audio-speed": {
+            "name": "Sync Audio With Speedhack",
+            "description": "Sync audio to speedhack",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "full-options-menu": {
+            "name": "Full Options Menu",
+            "description": "Expose full local options menu",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "paint-mode": {
+            "name": "Paint Mode",
+            "description": "Enable local free-draw paint mode",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "lock-cursor": {
+            "name": "Lock Cursor",
+            "description": "Lock cursor locally",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "restart-game": {
+            "name": "Restart Game Shortcut",
+            "description": "Restart the game shortcut",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "auto-song-download": {
+            "name": "Auto Song Download",
+            "description": "Allow automatic song downloads",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "click-between-frames": {
+            "name": "Click Between Frames",
+            "description": "Enable CBF-style input mode",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
         }
     }
 }
