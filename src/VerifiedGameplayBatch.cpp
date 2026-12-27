@@ -23,6 +23,21 @@ class $modify(VerifiedGameplayBatch, PlayLayer) {
     }
 
 
+    cocos2d::CCParticleSystemQuad* createCustomParticle(std::string const& key, ParticleStruct const& particleStruct, int minimum, bool dontAdd) {
+        if (Mod::get()->getSettingValue<bool>("no-particles") || Mod::get()->getSettingValue<bool>("no-death-effect")) {
+            return nullptr;
+        }
+        return PlayLayer::createCustomParticle(key, particleStruct, minimum, dontAdd);
+    }
+
+    void unclaimCustomParticle(std::string const& key, cocos2d::CCParticleSystemQuad* particle) {
+        if (Mod::get()->getSettingValue<bool>("no-particles") || Mod::get()->getSettingValue<bool>("no-death-effect")) {
+            if (particle) particle->removeFromParentAndCleanup(true);
+            return;
+        }
+        PlayLayer::unclaimCustomParticle(key, particle);
+    }
+
     void reverseDirection(EffectGameObject* object) {
         if (Mod::get()->getSettingValue<bool>("legacy-physics")) {
             PlayLayer::reverseDirection(object);

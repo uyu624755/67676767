@@ -168,13 +168,13 @@ Phase 0 progress notes (v0.2.0):
 | COS-01 | Solid Wave Trail | Q,E,G | 3 | unsupported |
 | COS-02 | Custom Wave Trail / Wave Trail Size | Q,E,G | 3 | unsupported |
 | COS-03 | No Wave Trail / Trail Cutting / Longer Trail / Force Trail / Force Ghost | Q | 3 | unsupported |
-| COS-04 | No Death Effect | Q,E,G | 3 | unsupported |
+| COS-04 | No Death Effect | Q,E,G | 3 | done |
 | COS-05 | No Respawn Flash / No Respawn Blink | Q,E | 3 | unsupported |
-| COS-06 | No Particles (Classic) / No Particles (Advanced) | Q,E | 3 | unsupported |
+| COS-06 | No Particles (Classic) / No Particles (Advanced) | Q,E | 3 | done |
 | COS-07 | No Glow / No Shaders | Q,E | 3 | unsupported |
 | COS-08 | No Circles / High Quality Circles | Q | 3 | done |
 | COS-09 | No Lightning / No Portal Lightning | Q,E | 3 | done |
-| COS-10 | No Orb Pulse / No Wave Pulse / Pulse Size | Q,G | 3 | unsupported |
+| COS-10 | No Orb Pulse / No Wave Pulse / Pulse Size | Q,G | 3 | done |
 | COS-11 | No Dash Fire / No Ship Fire / No Robot Fire / No Plat Jump Anim | Q,E,G | 3 | unsupported |
 | COS-12 | No Player Rotation | Q | 3 | unsupported |
 | COS-13 | No Spider Teleport / No Spider Dash | Q,E | 3 | unsupported |

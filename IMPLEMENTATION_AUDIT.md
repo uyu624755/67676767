@@ -24,6 +24,8 @@ This audit separates buildable menu modules from verified runtime hooks.
 - COS-08 / No Circles: src/VerifiedGameplayBatch.cpp — circleWaveWillBeRemoved override.
 - COS-09 / No Lightning: src/VerifiedGameplayBatch.cpp — lightningFlash overload overrides.
 
+- COS-04/06/10 / Particle and pulse suppression: src/VerifiedGameplayBatch.cpp — createCustomParticle/unclaimCustomParticle plus existing toggle hooks.
+
 ## Remaining status
 Rows not listed above are UI/settings or local-state modules that require additional bindings and hardware/runtime verification.
 They must not be reported as `done` until a public runtime hook is implemented and CI green.
