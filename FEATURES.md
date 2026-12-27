@@ -141,7 +141,7 @@ Phase 0 progress notes (v0.2.0):
 | HUD-01 | Label system: text labels, image labels, key checker | Q,G | 2 | unsupported |
 | HUD-02 | Label anchors, scale, opacity, rotation, colours, events, variables | Q,G | 2 | unsupported |
 | HUD-03 | FPS Counter label | G | 2 | done |
-| HUD-04 | CPS Counter label (P1/P2/Both, colouring) | G | 2 | unsupported |
+| HUD-04 | CPS Counter label (P1/P2/Both, colouring) | G | 2 | done |
 | HUD-05 | Noclip Accuracy label / Noclip Deaths label | Q,M,E,G | 2 | unsupported |
 | HUD-06 | Death Counter label | G | 2 | done |
 | HUD-07 | Session Time / Run Time label | G | 2 | done |

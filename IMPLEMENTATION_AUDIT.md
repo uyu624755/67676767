@@ -26,6 +26,8 @@ This audit separates buildable menu modules from verified runtime hooks.
 
 - COS-04/06/10 / Particle and pulse suppression: src/VerifiedGameplayBatch.cpp — createCustomParticle/unclaimCustomParticle plus existing toggle hooks.
 
+- HUD-04 / CPS Counter: src/CPSRuntime.cpp — PlayerObject::pushButton override.
+
 ## Remaining status
 Rows not listed above are UI/settings or local-state modules that require additional bindings and hardware/runtime verification.
 They must not be reported as `done` until a public runtime hook is implemented and CI green.
