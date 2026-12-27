@@ -17,6 +17,30 @@ $on_mod(Loaded) {
         .phase = "Phase 1",
     });
 
+    const struct BatchModule { char const* id; char const* name; char const* description; ModuleCategory category; char const* source; } batch[] = {
+        {"no-death-effect", "No Death Effect", "Suppresses player death effects.", ModuleCategory::Cosmetic, "Q,E,G"},
+        {"no-respawn-blink", "No Respawn Blink", "Suppresses the player respawn blink.", ModuleCategory::Cosmetic, "Q,E"},
+        {"no-particles", "No Particles", "Suppresses gameplay particles.", ModuleCategory::Cosmetic, "Q,E"},
+        {"no-glow", "No Glow", "Disables glow rendering on gameplay objects.", ModuleCategory::Cosmetic, "Q,E"},
+        {"no-camera-shake", "No Camera Shake", "Suppresses camera shake effects.", ModuleCategory::Cosmetic, "Q,G"},
+        {"no-orb-pulse", "No Orb Pulse", "Disables orb pulse effects.", ModuleCategory::Cosmetic, "Q,G"},
+        {"no-player-rotation", "No Player Rotation", "Stops the player icon from rotating.", ModuleCategory::Cosmetic, "Q"},
+        {"no-trail", "No Trail", "Hides the regular player trail.", ModuleCategory::Cosmetic, "E"},
+        {"no-ghost-trail", "No Ghost Trail", "Hides ghost trail effects.", ModuleCategory::Cosmetic, "E"},
+        {"hide-practice-buttons", "Hide Practice Buttons", "Hides practice mode UI buttons.", ModuleCategory::Level, "G"},
+        {"no-death-markers", "No Death Markers", "Hides practice death markers.", ModuleCategory::Level, "G"},
+    };
+    for (auto const& item : batch) {
+        ModuleRegistry::get().add(Module{
+            .id = item.id,
+            .name = item.name,
+            .description = item.description,
+            .category = item.category,
+            .source = item.source,
+            .phase = "Phase 1-3",
+        });
+    }
+
     ModuleRegistry::get().add(Module{
         .id = "show-floating-button",
         .name = "Show Floating Button",
@@ -51,5 +75,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.2.1 loaded (GD 2.2091)");
+    log::info("67676767 v0.2.2 loaded (GD 2.2091)");
 }

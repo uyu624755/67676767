@@ -18,6 +18,7 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
   - Floating "67676767" button on the running scene (show/hide, scale), open menu keybind (default Tab, remappable), menu UI scale.
   - First real module: Show Floating Button (System).
 - v0.2.1: LVL-01 Noclip for P1/P2; playable overlay toggle synced to the `noclip` setting.
+- v0.2.2: cosmetic batch — no camera shake, no trail, no ghost trail, hide practice attempts UI, and player visibility hooks.
 - Next: Phase 1 remaining Level features, see `FEATURES.md`.
 
 ## Build

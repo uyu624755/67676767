@@ -8,7 +8,7 @@
 	},
 	"id": "uyu624755.67676767",
 	"name": "67676767",
-	"version": "v0.2.1",
+	"version": "v0.2.2",
 	"developer": "uyu624755",
 	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
 	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
@@ -49,6 +49,17 @@
 			"type": "bool",
 			"default": false,
 			"category": "gameplay"
-		}
+		},
+		"no-death-effect": { "name": "No Death Effect", "description": "Suppresses player death effects.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-respawn-blink": { "name": "No Respawn Blink", "description": "Suppresses the player respawn blink.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-particles": { "name": "No Particles", "description": "Suppresses gameplay particles.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-glow": { "name": "No Glow", "description": "Disables glow rendering on gameplay objects.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-camera-shake": { "name": "No Camera Shake", "description": "Suppresses camera shake effects.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-orb-pulse": { "name": "No Orb Pulse", "description": "Disables orb pulse effects.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-player-rotation": { "name": "No Player Rotation", "description": "Stops the player icon from rotating.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-trail": { "name": "No Trail", "description": "Hides the regular player trail.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-ghost-trail": { "name": "No Ghost Trail", "description": "Hides ghost trail effects.", "type": "bool", "default": false, "category": "gameplay" },
+		"hide-practice-buttons": { "name": "Hide Practice Buttons", "description": "Hides practice mode UI buttons.", "type": "bool", "default": false, "category": "gameplay" },
+		"no-death-markers": { "name": "No Death Markers", "description": "Hides practice death markers.", "type": "bool", "default": false, "category": "gameplay" }
 	}
 }

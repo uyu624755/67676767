@@ -120,7 +120,7 @@ Phase 0 progress notes (v0.2.0):
 | LVL-48 | Ship Copter | G | 1 | todo |
 | LVL-49 | Mini Cube Icon | G | 1 | todo |
 | LVL-50 | No Exit Dual Effect / No Dash Fire | G | 1 | todo |
-| LVL-51 | Hide Practice Buttons | G | 1 | todo |
+| LVL-51 | Hide Practice Buttons | G | 1 | doing |
 | LVL-52 | No Death Markers | G | 1 | todo |
 | LVL-53 | Auto Disable Shake | G | 1 | todo |
 | LVL-54 | Auto Deafen | G | 1 | todo |
@@ -178,11 +178,11 @@ Phase 0 progress notes (v0.2.0):
 | COS-11 | No Dash Fire / No Ship Fire / No Robot Fire / No Plat Jump Anim | Q,E,G | 3 | todo |
 | COS-12 | No Player Rotation | Q | 3 | todo |
 | COS-13 | No Spider Teleport / No Spider Dash | Q,E | 3 | todo |
-| COS-14 | No Vehicle Particles / No Ghost Trail / No Trail | E | 3 | todo |
+| COS-14 | No Vehicle Particles / No Ghost Trail / No Trail | E | 3 | doing |
 | COS-15 | No Hide Trigger / No Platformer Jump Squish | E | 3 | todo |
 | COS-16 | No Gravity Effect / Disable Gravity Effect | G | 3 | todo |
 | COS-17 | No Orb Scale / Disable Orb Scale | G | 3 | todo |
-| COS-18 | No Camera Shake | Q,G | 3 | todo |
+| COS-18 | No Camera Shake | Q,G | 3 | done |
 | COS-19 | No Currency Reward Layer | Q | 3 | todo |
 | COS-20 | No Invisible Objects | Q | 3 | todo |
 | COS-21 | No Trail Blending | Q | 3 | todo |
