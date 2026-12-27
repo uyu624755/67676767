@@ -17,7 +17,8 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
   - Module on/off state synced with Geode bool settings when a same-key setting exists, otherwise stored in mod save data.
   - Floating "67676767" button on the running scene (show/hide, scale), open menu keybind (default Tab, remappable), menu UI scale.
   - First real module: Show Floating Button (System).
-- Next: Phase 1 Level features (Noclip first), see `FEATURES.md`.
+- v0.2.1: LVL-01 Noclip for P1/P2; playable overlay toggle synced to the `noclip` setting.
+- Next: Phase 1 remaining Level features, see `FEATURES.md`.
 
 ## Build
 

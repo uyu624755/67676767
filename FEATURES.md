@@ -70,7 +70,7 @@ Phase 0 progress notes (v0.2.0):
 
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
-| LVL-01 | Noclip (toggle, P1/P2, keybind, NC button) | Q,E,G | 1 | todo |
+| LVL-01 | Noclip (toggle, P1/P2, keybind, NC button) | Q,E,G | 1 | done |
 | LVL-02 | Noclip Accuracy (%) + Noclip Deaths | Q,M,E,G | 1 | todo |
 | LVL-03 | Noclip Limit / Tint on (would-be) death | Q,G | 1 | todo |
 | LVL-04 | Best Run (`start% -> end%`), Best Run label, top-5 runs, decimal %, run info | Q,G | 1 | todo |

@@ -9,6 +9,15 @@ using namespace geode::prelude;
 
 $on_mod(Loaded) {
     ModuleRegistry::get().add(Module{
+        .id = "noclip",
+        .name = "Noclip",
+        .description = "Prevents P1/P2 player deaths from level hazards.",
+        .category = ModuleCategory::Level,
+        .source = "Q,E,G",
+        .phase = "Phase 1",
+    });
+
+    ModuleRegistry::get().add(Module{
         .id = "show-floating-button",
         .name = "Show Floating Button",
         .description = "Shows the floating 67676767 button on screen. You can still open the menu with the Open Menu keybind.",
@@ -42,5 +51,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.2.0 loaded (GD 2.2091)");
+    log::info("67676767 v0.2.1 loaded (GD 2.2091)");
 }
