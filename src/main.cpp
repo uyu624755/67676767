@@ -45,6 +45,14 @@ $on_mod(Loaded) {
         {"unlock-shops", "Unlock Shops", "Unlocks shop UI locally.", ModuleCategory::Universal, "E"},
         {"unlock-vaults", "Unlock Vaults", "Unlocks vault UI locally.", ModuleCategory::Universal, "E"},
         {"unlock-all-icons", "Unlock All Icons", "Unlocks all icon selections locally.", ModuleCategory::Universal, "Q,E"},
+        {"fps-counter", "FPS Counter", "Shows a basic FPS counter.", ModuleCategory::Hud, "G"},
+        {"cps-counter", "CPS Counter", "Shows P1/P2 click counters.", ModuleCategory::Hud, "G"},
+        {"death-counter", "Death Counter", "Shows the session death count.", ModuleCategory::Hud, "G"},
+        {"session-time", "Session Time", "Shows elapsed session time.", ModuleCategory::Hud, "G"},
+        {"progress-label", "Progress Label", "Shows enhanced level progress.", ModuleCategory::Hud, "G"},
+        {"show-touches", "Show Touches", "Displays touch markers.", ModuleCategory::Universal, "Q,G"},
+        {"restart-attempt-shortcut", "Restart Attempt", "Shortcut module for restarting the current attempt.", ModuleCategory::Shortcuts, "Q,E,G"},
+        {"toggle-practice-shortcut", "Toggle Practice", "Shortcut module for toggling practice mode.", ModuleCategory::Shortcuts, "Q"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -91,5 +99,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.4.0 loaded (GD 2.2091)");
+    log::info("67676767 v0.5.0 loaded (GD 2.2091)");
 }

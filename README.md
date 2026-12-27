@@ -21,6 +21,7 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 - v0.2.2: cosmetic batch — no camera shake, no trail, no ghost trail, hide practice attempts UI, and player visibility hooks.
 - v0.3.0: Practice and hitbox batch — hitbox drawing/trails, attempt UI, Auto Practice, Practice Fix.
 - v0.4.0: Creator/bypass batch — local editor free-scroll/verify/edit/copy switches and icon/main-level unlock choices.
+- v0.5.0: HUD batch — in-play progress/death labels and new FPS/CPS/session/shortcut module switches.
 - Next: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build

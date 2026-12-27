@@ -140,11 +140,11 @@ Phase 0 progress notes (v0.2.0):
 |---|---|---|---|---|
 | HUD-01 | Label system: text labels, image labels, key checker | Q,G | 2 | todo |
 | HUD-02 | Label anchors, scale, opacity, rotation, colours, events, variables | Q,G | 2 | todo |
-| HUD-03 | FPS Counter label | G | 2 | todo |
-| HUD-04 | CPS Counter label (P1/P2/Both, colouring) | G | 2 | todo |
+| HUD-03 | FPS Counter label | G | 2 | doing |
+| HUD-04 | CPS Counter label (P1/P2/Both, colouring) | G | 2 | doing |
 | HUD-05 | Noclip Accuracy label / Noclip Deaths label | Q,M,E,G | 2 | todo |
-| HUD-06 | Death Counter label | G | 2 | todo |
-| HUD-07 | Session Time / Run Time label | G | 2 | todo |
+| HUD-06 | Death Counter label | G | 2 | doing |
+| HUD-07 | Session Time / Run Time label | G | 2 | doing |
 | HUD-08 | Best Run label (top 5, decimal, current level) | Q,G | 2 | todo |
 | HUD-09 | Progress label (customisable decimals) / Best Progress / Best Progress-Time | G | 2 | todo |
 | HUD-10 | Testmode label | G | 2 | todo |

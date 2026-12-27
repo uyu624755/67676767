@@ -8,7 +8,7 @@
 	},
 	"id": "uyu624755.67676767",
 	"name": "67676767",
-	"version": "v0.4.0",
+	"version": "v0.5.0",
 	"developer": "uyu624755",
 	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
 	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
@@ -76,6 +76,14 @@
 		"unlock-main-levels": { "name": "Unlock Main Levels", "description": "Unlocks main level selections in local UI.", "type": "bool", "default": false, "category": "universal" },
 		"unlock-shops": { "name": "Unlock Shops", "description": "Unlocks shop UI locally.", "type": "bool", "default": false, "category": "universal" },
 		"unlock-vaults": { "name": "Unlock Vaults", "description": "Unlocks vault UI locally.", "type": "bool", "default": false, "category": "universal" },
-		"unlock-all-icons": { "name": "Unlock All Icons", "description": "Unlocks all icon and colour selections locally.", "type": "bool", "default": false, "category": "universal" }
+		"unlock-all-icons": { "name": "Unlock All Icons", "description": "Unlocks all icon and colour selections locally.", "type": "bool", "default": false, "category": "universal" },
+		"fps-counter": { "name": "FPS Counter", "description": "Shows a basic FPS counter while playing.", "type": "bool", "default": false, "category": "hud" },
+		"cps-counter": { "name": "CPS Counter", "description": "Shows P1/P2 click counters while playing.", "type": "bool", "default": false, "category": "hud" },
+		"death-counter": { "name": "Death Counter", "description": "Shows the session death count while playing.", "type": "bool", "default": false, "category": "hud" },
+		"session-time": { "name": "Session Time", "description": "Shows elapsed session time.", "type": "bool", "default": false, "category": "hud" },
+		"progress-label": { "name": "Progress Label", "description": "Shows an enhanced level progress label.", "type": "bool", "default": false, "category": "hud" },
+		"show-touches": { "name": "Show Touches", "description": "Displays touch markers for input debugging.", "type": "bool", "default": false, "category": "universal" },
+		"restart-attempt-shortcut": { "name": "Restart Attempt Shortcut", "description": "Shortcut module for restarting the current attempt.", "type": "bool", "default": false, "category": "gameplay" },
+		"toggle-practice-shortcut": { "name": "Toggle Practice Shortcut", "description": "Shortcut module for toggling practice mode.", "type": "bool", "default": false, "category": "gameplay" }
 	}
 }
