@@ -5,13 +5,14 @@
 using namespace geode::prelude;
 
 class $modify(SpeedPlayLayer, PlayLayer) {
-    void setup() {
-        PlayLayer::setup();
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         float scale = Mod::get()->getSettingValue<float>("speedhack");
         if (scale < 0.1f) scale = 0.1f;
         if (scale > 5.0f) scale = 5.0f;
         this->m_speedhack = scale;
         this->m_speedhackAudio = scale;
+        return true;
     }
 };
 

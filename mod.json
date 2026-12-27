@@ -1,101 +1,394 @@
 {
-	"geode": "6.2.0",
-	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
-	},
-	"id": "uyu624755.67676767",
-	"name": "67676767",
-	"version": "v0.7.0",
-	"developer": "uyu624755",
-	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
-	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
-	"settings": {
-		"open-menu-keybind": {
-			"name": "Open Menu Keybind",
-			"description": "Opens or closes the 67676767 overlay menu.",
-			"type": "keybind",
-			"default": "Tab",
-			"category": "gameplay",
-			"priority": 8008135
-		},
-		"show-floating-button": {
-			"name": "Show Floating Button",
-			"description": "Shows the floating 67676767 button on screen. You can still open the menu with the Open Menu keybind.",
-			"type": "bool",
-			"default": true
-		},
-		"floating-button-scale": {
-			"name": "Floating Button Scale",
-			"description": "Scale of the floating button.",
-			"type": "float",
-			"default": 0.9,
-			"min": 0.4,
-			"max": 1.5
-		},
-		"menu-ui-scale": {
-			"name": "Menu UI Scale",
-			"description": "Scale of the overlay menu panel.",
-			"type": "float",
-			"default": 1.0,
-			"min": 0.6,
-			"max": 1.3
-		},
-		"noclip": {
-			"name": "Noclip",
-			"description": "Prevents P1/P2 deaths from hazards. Practice and normal modes.",
-			"type": "bool",
-			"default": false,
-			"category": "gameplay"
-		},
-		"no-death-effect": { "name": "No Death Effect", "description": "Suppresses player death effects.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-respawn-blink": { "name": "No Respawn Blink", "description": "Suppresses the player respawn blink.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-particles": { "name": "No Particles", "description": "Suppresses gameplay particles.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-glow": { "name": "No Glow", "description": "Disables glow rendering on gameplay objects.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-camera-shake": { "name": "No Camera Shake", "description": "Suppresses camera shake effects.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-orb-pulse": { "name": "No Orb Pulse", "description": "Disables orb pulse effects.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-player-rotation": { "name": "No Player Rotation", "description": "Stops the player icon from rotating.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-trail": { "name": "No Trail", "description": "Hides the regular player trail.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-ghost-trail": { "name": "No Ghost Trail", "description": "Hides ghost trail effects.", "type": "bool", "default": false, "category": "gameplay" },
-		"hide-practice-buttons": { "name": "Hide Practice Buttons", "description": "Hides practice mode UI buttons.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-death-markers": { "name": "No Death Markers", "description": "Hides practice death markers.", "type": "bool", "default": false, "category": "gameplay" },
-		"show-hitboxes": { "name": "Show Hitboxes", "description": "Draws gameplay hitboxes.", "type": "bool", "default": false, "category": "gameplay" },
-		"show-hitbox-trail": { "name": "Hitbox Trail", "description": "Draws hitbox trails for players.", "type": "bool", "default": false, "category": "gameplay" },
-		"hide-attempts": { "name": "Hide Attempts", "description": "Hides the attempt counter in levels.", "type": "bool", "default": false, "category": "gameplay" },
-		"freeze-attempts": { "name": "Freeze Attempts", "description": "Keeps attempt state hidden and unchanged.", "type": "bool", "default": false, "category": "gameplay" },
-		"auto-practice-mode": { "name": "Auto Practice Mode", "description": "Keeps practice mode enabled while entering levels.", "type": "bool", "default": false, "category": "gameplay" },
-		"practice-fix": { "name": "Practice Fix", "description": "Stabilizes practice mode transitions.", "type": "bool", "default": false, "category": "gameplay" },
-		"verify-hack": { "name": "Verify Hack", "description": "Allows local verification bypass in editor workflows.", "type": "bool", "default": false, "category": "editor" },
-		"level-edit": { "name": "Level Edit", "description": "Allows local editing of loaded levels.", "type": "bool", "default": false, "category": "editor" },
-		"copy-hack": { "name": "Copy Hack", "description": "Allows local copy operations in editor workflows.", "type": "bool", "default": false, "category": "editor" },
-		"no-copy-mark": { "name": "No Copy Mark", "description": "Removes copy markers from local editor objects.", "type": "bool", "default": false, "category": "editor" },
-		"free-scroll": { "name": "Free Scroll", "description": "Removes editor zoom scroll restrictions.", "type": "bool", "default": false, "category": "editor" },
-		"unlock-icons": { "name": "Unlock Icons", "description": "Unlocks icon choices in local UI.", "type": "bool", "default": false, "category": "universal" },
-		"unlock-main-levels": { "name": "Unlock Main Levels", "description": "Unlocks main level selections in local UI.", "type": "bool", "default": false, "category": "universal" },
-		"unlock-shops": { "name": "Unlock Shops", "description": "Unlocks shop UI locally.", "type": "bool", "default": false, "category": "universal" },
-		"unlock-vaults": { "name": "Unlock Vaults", "description": "Unlocks vault UI locally.", "type": "bool", "default": false, "category": "universal" },
-		"unlock-all-icons": { "name": "Unlock All Icons", "description": "Unlocks all icon and colour selections locally.", "type": "bool", "default": false, "category": "universal" },
-		"fps-counter": { "name": "FPS Counter", "description": "Shows a basic FPS counter while playing.", "type": "bool", "default": false, "category": "hud" },
-		"cps-counter": { "name": "CPS Counter", "description": "Shows P1/P2 click counters while playing.", "type": "bool", "default": false, "category": "hud" },
-		"death-counter": { "name": "Death Counter", "description": "Shows the session death count while playing.", "type": "bool", "default": false, "category": "hud" },
-		"session-time": { "name": "Session Time", "description": "Shows elapsed session time.", "type": "bool", "default": false, "category": "hud" },
-		"progress-label": { "name": "Progress Label", "description": "Shows an enhanced level progress label.", "type": "bool", "default": false, "category": "hud" },
-		"show-touches": { "name": "Show Touches", "description": "Displays touch markers for input debugging.", "type": "bool", "default": false, "category": "universal" },
-		"restart-attempt-shortcut": { "name": "Restart Attempt Shortcut", "description": "Shortcut module for restarting the current attempt.", "type": "bool", "default": false, "category": "gameplay" },
-		"toggle-practice-shortcut": { "name": "Toggle Practice Shortcut", "description": "Shortcut module for toggling practice mode.", "type": "bool", "default": false, "category": "gameplay" },
-		"startpos-picker": { "name": "StartPos Picker", "description": "Enable local StartPos cycling controls.", "type": "bool", "default": false, "category": "gameplay" },
-		"accurate-percentage": { "name": "Accurate Percentage", "description": "Shows precise level percentage.", "type": "bool", "default": false, "category": "hud" },
-		"best-run": { "name": "Best Run", "description": "Tracks and displays the best attempt percentage.", "type": "bool", "default": false, "category": "hud" },
-		"from-percent": { "name": "From Percent", "description": "Allows local start-from-percentage controls.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-transition": { "name": "No Transition", "description": "Skips scene transition fades locally.", "type": "bool", "default": false, "category": "cosmetic" },
-		"instant-restart": { "name": "Instant Restart", "description": "Restarts attempts without transition delay.", "type": "bool", "default": false, "category": "gameplay" },
-		"pause-on-loss": { "name": "Pause On Focus Loss", "description": "Pauses gameplay when the app loses focus.", "type": "bool", "default": false, "category": "universal" },
-		"confirm-restart": { "name": "Confirm Restart", "description": "Requires confirmation before restarting.", "type": "bool", "default": false, "category": "gameplay" },
-		"confirm-quit": { "name": "Confirm Quit", "description": "Requires confirmation before quitting.", "type": "bool", "default": false, "category": "gameplay" },
-		"speedhack": { "name": "Speedhack", "description": "Runtime gameplay time scale.", "type": "float", "default": 1.0, "min": 0.1, "max": 5.0, "category": "gameplay" },
-		"custom-fps": { "name": "Custom FPS", "description": "Targets a custom frame rate.", "type": "float", "default": 60.0, "min": 30.0, "max": 240.0, "category": "gameplay" },
-		"noclip-accuracy": { "name": "Noclip Accuracy", "description": "Tracks would-be deaths while noclip is active.", "type": "bool", "default": false, "category": "hud" }
-	}
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "uyu624755.67676767",
+    "name": "67676767",
+    "version": "v0.7.1",
+    "developer": "uyu624755",
+    "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
+    "tags": [
+        "cheat",
+        "gameplay",
+        "enhancement",
+        "utility",
+        "interface",
+        "customization"
+    ],
+    "settings": {
+        "open-menu-keybind": {
+            "name": "Open Menu Keybind",
+            "description": "Opens or closes the 67676767 overlay menu.",
+            "type": "keybind",
+            "default": "Tab",
+            "category": "gameplay",
+            "priority": 8008135
+        },
+        "show-floating-button": {
+            "name": "Show Floating Button",
+            "description": "Shows the floating 67676767 button on screen. You can still open the menu with the Open Menu keybind.",
+            "type": "bool",
+            "default": true
+        },
+        "floating-button-scale": {
+            "name": "Floating Button Scale",
+            "description": "Scale of the floating button.",
+            "type": "float",
+            "default": 0.9,
+            "min": 0.4,
+            "max": 1.5
+        },
+        "menu-ui-scale": {
+            "name": "Menu UI Scale",
+            "description": "Scale of the overlay menu panel.",
+            "type": "float",
+            "default": 1.0,
+            "min": 0.6,
+            "max": 1.3
+        },
+        "noclip": {
+            "name": "Noclip",
+            "description": "Prevents P1/P2 deaths from hazards. Practice and normal modes.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-death-effect": {
+            "name": "No Death Effect",
+            "description": "Suppresses player death effects.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-respawn-blink": {
+            "name": "No Respawn Blink",
+            "description": "Suppresses the player respawn blink.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-particles": {
+            "name": "No Particles",
+            "description": "Suppresses gameplay particles.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-glow": {
+            "name": "No Glow",
+            "description": "Disables glow rendering on gameplay objects.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-camera-shake": {
+            "name": "No Camera Shake",
+            "description": "Suppresses camera shake effects.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-orb-pulse": {
+            "name": "No Orb Pulse",
+            "description": "Disables orb pulse effects.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-player-rotation": {
+            "name": "No Player Rotation",
+            "description": "Stops the player icon from rotating.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-trail": {
+            "name": "No Trail",
+            "description": "Hides the regular player trail.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-ghost-trail": {
+            "name": "No Ghost Trail",
+            "description": "Hides ghost trail effects.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "hide-practice-buttons": {
+            "name": "Hide Practice Buttons",
+            "description": "Hides practice mode UI buttons.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-death-markers": {
+            "name": "No Death Markers",
+            "description": "Hides practice death markers.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "show-hitboxes": {
+            "name": "Show Hitboxes",
+            "description": "Draws gameplay hitboxes.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "show-hitbox-trail": {
+            "name": "Hitbox Trail",
+            "description": "Draws hitbox trails for players.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "hide-attempts": {
+            "name": "Hide Attempts",
+            "description": "Hides the attempt counter in levels.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "freeze-attempts": {
+            "name": "Freeze Attempts",
+            "description": "Keeps attempt state hidden and unchanged.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "auto-practice-mode": {
+            "name": "Auto Practice Mode",
+            "description": "Keeps practice mode enabled while entering levels.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "practice-fix": {
+            "name": "Practice Fix",
+            "description": "Stabilizes practice mode transitions.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "verify-hack": {
+            "name": "Verify Hack",
+            "description": "Allows local verification bypass in editor workflows.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "level-edit": {
+            "name": "Level Edit",
+            "description": "Allows local editing of loaded levels.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "copy-hack": {
+            "name": "Copy Hack",
+            "description": "Allows local copy operations in editor workflows.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "no-copy-mark": {
+            "name": "No Copy Mark",
+            "description": "Removes copy markers from local editor objects.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "free-scroll": {
+            "name": "Free Scroll",
+            "description": "Removes editor zoom scroll restrictions.",
+            "type": "bool",
+            "default": false,
+            "category": "editor"
+        },
+        "unlock-icons": {
+            "name": "Unlock Icons",
+            "description": "Unlocks icon choices in local UI.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "unlock-main-levels": {
+            "name": "Unlock Main Levels",
+            "description": "Unlocks main level selections in local UI.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "unlock-shops": {
+            "name": "Unlock Shops",
+            "description": "Unlocks shop UI locally.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "unlock-vaults": {
+            "name": "Unlock Vaults",
+            "description": "Unlocks vault UI locally.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "unlock-all-icons": {
+            "name": "Unlock All Icons",
+            "description": "Unlocks all icon and colour selections locally.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "fps-counter": {
+            "name": "FPS Counter",
+            "description": "Shows a basic FPS counter while playing.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "cps-counter": {
+            "name": "CPS Counter",
+            "description": "Shows P1/P2 click counters while playing.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "death-counter": {
+            "name": "Death Counter",
+            "description": "Shows the session death count while playing.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "session-time": {
+            "name": "Session Time",
+            "description": "Shows elapsed session time.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "progress-label": {
+            "name": "Progress Label",
+            "description": "Shows an enhanced level progress label.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "show-touches": {
+            "name": "Show Touches",
+            "description": "Displays touch markers for input debugging.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "restart-attempt-shortcut": {
+            "name": "Restart Attempt Shortcut",
+            "description": "Shortcut module for restarting the current attempt.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "toggle-practice-shortcut": {
+            "name": "Toggle Practice Shortcut",
+            "description": "Shortcut module for toggling practice mode.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "startpos-picker": {
+            "name": "StartPos Picker",
+            "description": "Enable local StartPos cycling controls.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "accurate-percentage": {
+            "name": "Accurate Percentage",
+            "description": "Shows precise level percentage.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "best-run": {
+            "name": "Best Run",
+            "description": "Tracks and displays the best attempt percentage.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "from-percent": {
+            "name": "From Percent",
+            "description": "Allows local start-from-percentage controls.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "no-transition": {
+            "name": "No Transition",
+            "description": "Skips scene transition fades locally.",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
+        },
+        "instant-restart": {
+            "name": "Instant Restart",
+            "description": "Restarts attempts without transition delay.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "pause-on-loss": {
+            "name": "Pause On Focus Loss",
+            "description": "Pauses gameplay when the app loses focus.",
+            "type": "bool",
+            "default": false,
+            "category": "universal"
+        },
+        "confirm-restart": {
+            "name": "Confirm Restart",
+            "description": "Requires confirmation before restarting.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "confirm-quit": {
+            "name": "Confirm Quit",
+            "description": "Requires confirmation before quitting.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "speedhack": {
+            "name": "Speedhack",
+            "description": "Runtime gameplay time scale.",
+            "type": "float",
+            "default": 1.0,
+            "min": 0.1,
+            "max": 5.0,
+            "category": "gameplay"
+        },
+        "custom-fps": {
+            "name": "Custom FPS",
+            "description": "Targets a custom frame rate.",
+            "type": "float",
+            "default": 60.0,
+            "min": 30.0,
+            "max": 240.0,
+            "category": "gameplay"
+        },
+        "noclip-accuracy": {
+            "name": "Noclip Accuracy",
+            "description": "Tracks would-be deaths while noclip is active.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        }
+    }
 }

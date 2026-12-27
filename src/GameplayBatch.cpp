@@ -28,7 +28,7 @@ class $modify(GameplayBatchPlayLayer, PlayLayer) {
     }
 
     void resetLevel() {
-        if (Mod::get()->getSettingValue<bool>("confirm-restart") && this->isActive()) {
+        if (Mod::get()->getSettingValue<bool>("confirm-restart")) {
             Mod::get()->setSavedValue("67676767_confirm_restart", true);
         }
         if (Mod::get()->getSettingValue<bool>("instant-restart")) {
