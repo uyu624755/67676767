@@ -29,6 +29,12 @@ $on_mod(Loaded) {
         {"no-ghost-trail", "No Ghost Trail", "Hides ghost trail effects.", ModuleCategory::Cosmetic, "E"},
         {"hide-practice-buttons", "Hide Practice Buttons", "Hides practice mode UI buttons.", ModuleCategory::Level, "G"},
         {"no-death-markers", "No Death Markers", "Hides practice death markers.", ModuleCategory::Level, "G"},
+        {"show-hitboxes", "Show Hitboxes", "Draws gameplay hitboxes.", ModuleCategory::Level, "Q,M,E,G"},
+        {"show-hitbox-trail", "Hitbox Trail", "Draws player hitbox trails.", ModuleCategory::Level, "E,G"},
+        {"hide-attempts", "Hide Attempts", "Hides the attempt counter.", ModuleCategory::Level, "Q,E,G"},
+        {"freeze-attempts", "Freeze Attempts", "Keeps attempt state unchanged.", ModuleCategory::Level, "Q,E,G"},
+        {"auto-practice-mode", "Auto Practice Mode", "Keeps practice mode enabled.", ModuleCategory::Level, "Q,E"},
+        {"practice-fix", "Practice Fix", "Stabilizes practice mode transitions.", ModuleCategory::Level, "E,G"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -75,5 +81,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.2.2 loaded (GD 2.2091)");
+    log::info("67676767 v0.3.0 loaded (GD 2.2091)");
 }

@@ -8,7 +8,7 @@
 	},
 	"id": "uyu624755.67676767",
 	"name": "67676767",
-	"version": "v0.2.2",
+	"version": "v0.3.0",
 	"developer": "uyu624755",
 	"description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
 	"tags": ["cheat", "gameplay", "enhancement", "utility", "interface", "customization"],
@@ -60,6 +60,12 @@
 		"no-trail": { "name": "No Trail", "description": "Hides the regular player trail.", "type": "bool", "default": false, "category": "gameplay" },
 		"no-ghost-trail": { "name": "No Ghost Trail", "description": "Hides ghost trail effects.", "type": "bool", "default": false, "category": "gameplay" },
 		"hide-practice-buttons": { "name": "Hide Practice Buttons", "description": "Hides practice mode UI buttons.", "type": "bool", "default": false, "category": "gameplay" },
-		"no-death-markers": { "name": "No Death Markers", "description": "Hides practice death markers.", "type": "bool", "default": false, "category": "gameplay" }
+		"no-death-markers": { "name": "No Death Markers", "description": "Hides practice death markers.", "type": "bool", "default": false, "category": "gameplay" },
+		"show-hitboxes": { "name": "Show Hitboxes", "description": "Draws gameplay hitboxes.", "type": "bool", "default": false, "category": "gameplay" },
+		"show-hitbox-trail": { "name": "Hitbox Trail", "description": "Draws hitbox trails for players.", "type": "bool", "default": false, "category": "gameplay" },
+		"hide-attempts": { "name": "Hide Attempts", "description": "Hides the attempt counter in levels.", "type": "bool", "default": false, "category": "gameplay" },
+		"freeze-attempts": { "name": "Freeze Attempts", "description": "Keeps attempt state hidden and unchanged.", "type": "bool", "default": false, "category": "gameplay" },
+		"auto-practice-mode": { "name": "Auto Practice Mode", "description": "Keeps practice mode enabled while entering levels.", "type": "bool", "default": false, "category": "gameplay" },
+		"practice-fix": { "name": "Practice Fix", "description": "Stabilizes practice mode transitions.", "type": "bool", "default": false, "category": "gameplay" }
 	}
 }

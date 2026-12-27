@@ -75,7 +75,7 @@ Phase 0 progress notes (v0.2.0):
 | LVL-03 | Noclip Limit / Tint on (would-be) death | Q,G | 1 | todo |
 | LVL-04 | Best Run (`start% -> end%`), Best Run label, top-5 runs, decimal %, run info | Q,G | 1 | todo |
 | LVL-05 | Percentage labels: Accurate %, Classic %, Best-in-label, Best Progress / Best Progress-Time | Q,E,G | 1 | todo |
-| LVL-06 | Show Hitboxes (player, hazards, solids, passables, interactables, fill, opacity) | Q,M,E,G | 1 | todo |
+| LVL-06 | Show Hitboxes (player, hazards, solids, passables, interactables, fill, opacity) | Q,M,E,G | 1 | doing |
 | LVL-07 | Hitbox extras: Hitbox Trail (RingBuffer, colours), Hitbox Multiplier, Show Player, Show Death Object, editor-safe | Q,E,G | 1 | todo |
 | LVL-08 | Show Trajectory (incl. breakable blocks, 1-frame accurate) | Q,E,G | 1 | todo |
 | LVL-09 | StartPos Switcher (buttons + keybinds, current/total, opacity, min/max opacity) | Q,M,E,G | 1 | todo |
@@ -93,9 +93,9 @@ Phase 0 progress notes (v0.2.0):
 | LVL-21 | Straight Fly Bot | G | 1 | todo |
 | LVL-22 | Click Between Frames (CBF) + COS + CBS toggles | Q,E,G | 1 | todo |
 | LVL-23 | Force Platformer / All Modes Platformer / Plat Gamemodes | Q,E,G | 1 | todo |
-| LVL-24 | Freeze Attempts / Hide Attempts | Q,E,G | 1 | todo |
-| LVL-25 | Auto Practice Mode | Q,E | 1 | todo |
-| LVL-26 | Practice Fix | E,G | 1 | todo |
+| LVL-24 | Freeze Attempts / Hide Attempts | Q,E,G | 1 | doing |
+| LVL-25 | Auto Practice Mode | Q,E | 1 | doing |
+| LVL-26 | Practice Fix | E,G | 1 | doing |
 | LVL-27 | Practice Coins | E | 1 | todo |
 | LVL-28 | Practice Complete / 0% Practice Complete | Q,G,E(ZeroPercentPractice) | 1 | todo |
 | LVL-29 | Checkpoint Fix | Q | 1 | todo |
