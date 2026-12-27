@@ -24,6 +24,8 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 - v0.5.0: HUD batch — in-play progress/death labels and new FPS/CPS/session/shortcut module switches.
 - v0.6.0: Final gameplay batch — StartPos, accurate/best-run HUD, instant restart, focus/confirmation and transition controls.
 - v0.7.0: Runtime gameplay batch — Noclip counters, Speedhack, Custom FPS, StartPos cycling and Best Run tracking.
+- v0.7.1: Runtime hook fix and verified 6-target build.
+- v0.8.0: Practice/respawn/coin batch — practice coins, practice complete, checkpoint fix, respawn delay, trigger stop and coin visibility.
 - Next: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build

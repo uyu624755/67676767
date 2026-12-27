@@ -8,7 +8,7 @@
     },
     "id": "uyu624755.67676767",
     "name": "67676767",
-    "version": "v0.7.1",
+    "version": "v0.8.0",
     "developer": "uyu624755",
     "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
     "tags": [
@@ -386,6 +386,64 @@
         "noclip-accuracy": {
             "name": "Noclip Accuracy",
             "description": "Tracks would-be deaths while noclip is active.",
+            "type": "bool",
+            "default": false,
+            "category": "hud"
+        },
+        "practice-coins": {
+            "name": "Practice Coins",
+            "description": "Collects user coins while practice mode is active.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "practice-complete": {
+            "name": "Practice Complete",
+            "description": "Marks practice runs as complete locally.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "zero-percent-practice": {
+            "name": "0% Practice Complete",
+            "description": "Allows practice completion from zero percent.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "checkpoint-fix": {
+            "name": "Checkpoint Fix",
+            "description": "Corrects checkpoint state after resets.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "respawn-delay": {
+            "name": "Respawn Delay",
+            "description": "Sets a custom respawn delay in milliseconds.",
+            "type": "float",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 500.0,
+            "category": "gameplay"
+        },
+        "stop-triggers-on-death": {
+            "name": "Stop Triggers On Death",
+            "description": "Stops trigger processing after death.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "always-show-coins": {
+            "name": "Always Show Coins",
+            "description": "Keeps all coin objects visible.",
+            "type": "bool",
+            "default": false,
+            "category": "gameplay"
+        },
+        "coin-tracers": {
+            "name": "Coin Tracers",
+            "description": "Keeps coin targets visible.",
             "type": "bool",
             "default": false,
             "category": "hud"

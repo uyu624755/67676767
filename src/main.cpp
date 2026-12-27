@@ -65,6 +65,14 @@ $on_mod(Loaded) {
         {"speedhack", "Speedhack", "Runtime gameplay time scale.", ModuleCategory::Level, "Q,E,G"},
         {"custom-fps", "Custom FPS", "Targets a custom frame rate.", ModuleCategory::Level, "Q,E,G"},
         {"noclip-accuracy", "Noclip Accuracy", "Tracks would-be deaths.", ModuleCategory::Hud, "Q,M,E,G"},
+        {"practice-coins", "Practice Coins", "Collects user coins in practice.", ModuleCategory::Level, "E"},
+        {"practice-complete", "Practice Complete", "Marks practice runs complete.", ModuleCategory::Level, "Q,G,E"},
+        {"zero-percent-practice", "0% Practice Complete", "Allows practice completion from zero percent.", ModuleCategory::Level, "G,E"},
+        {"checkpoint-fix", "Checkpoint Fix", "Corrects checkpoint state after resets.", ModuleCategory::Level, "Q"},
+        {"respawn-delay", "Respawn Delay", "Sets custom respawn delay.", ModuleCategory::Level, "Q,E,G"},
+        {"stop-triggers-on-death", "Stop Triggers On Death", "Stops trigger processing on death.", ModuleCategory::Level, "Q,E"},
+        {"always-show-coins", "Always Show Coins", "Keeps all coins visible.", ModuleCategory::Level, "Q,E,G"},
+        {"coin-tracers", "Coin Tracers", "Shows coin tracer targets.", ModuleCategory::Hud, "Q,E,G"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -111,5 +119,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v0.7.1 loaded (GD 2.2091)");
+    log::info("67676767 v0.8.0 loaded (GD 2.2091)");
 }
