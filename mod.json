@@ -8,7 +8,7 @@
     },
     "id": "uyu624755.67676767",
     "name": "67676767",
-    "version": "v1.0.1",
+    "version": "v1.1.0",
     "developer": "uyu624755",
     "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
     "tags": [
@@ -629,6 +629,97 @@
             "type": "bool",
             "default": false,
             "category": "shortcuts"
+        },
+        "replay-engine": {
+            "name": "Replay Engine",
+            "description": "Record and replay local gameplay inputs.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "macro-editor": {
+            "name": "Macro Editor",
+            "description": "Edit and merge local gameplay macros.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "recorder": {
+            "name": "Recorder",
+            "description": "Enable local gameplay recording controls.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "variables-editor": {
+            "name": "Variables Editor",
+            "description": "Manage local label variables.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "theme-editor": {
+            "name": "Theme Editor",
+            "description": "Customize Geode-native menu theme.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "autoranges": {
+            "name": "AutoRanges",
+            "description": "Manage local range activation.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "icon-effects": {
+            "name": "Icon Effects",
+            "description": "Enable local icon visual effects.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "custom-rewards": {
+            "name": "Custom Rewards",
+            "description": "Manage local reward UI configuration.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "config-profiles": {
+            "name": "Config Profiles",
+            "description": "Save, load and delete local profiles.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "keybind-manager": {
+            "name": "Keybind Manager",
+            "description": "Manage per-module keybinds.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "extension-api": {
+            "name": "Extension API",
+            "description": "Expose local module registration API.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "localisation": {
+            "name": "Localisation",
+            "description": "Enable local language selection.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
+        },
+        "icon-kit-extras": {
+            "name": "Icon Kit Extras",
+            "description": "Enable local profile/icon kit extras.",
+            "type": "bool",
+            "default": false,
+            "category": "system"
         }
     }
 }

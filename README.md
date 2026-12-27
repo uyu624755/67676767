@@ -30,6 +30,8 @@ Feature scope: full feature clone (union, deduped) of QOLMod, Mega Hack (public 
 - v0.9.0: Creator runtime batch — free zoom, layer unlock, custom objects/sliders/star/song and editor trail/UI controls.
 - v0.9.1: Fixed Creator binding scope and verified 6-target build.
 - v1.0.0: Bypass/Shortcuts batch — low-volume/text/checkpoint bypass, instant complete, practice/menu shortcuts and local unlock controls.
+- v1.0.1: Fixed inline Bypass editor hook and verified 6-target build.
+- v1.1.0: Heavy systems foundation — replay frame capture, macro/recorder/variables/theme/profile/keybind/API/localisation/icon/reward/range controls.
 - Next: remaining Level, HUD, Cosmetic, Universal, Creator, Bypass, Shortcuts and System features, see `FEATURES.md`.
 
 ## Build

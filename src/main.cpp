@@ -99,6 +99,19 @@ $on_mod(Loaded) {
         {"toggle-practice", "Toggle Practice", "Shortcut to toggle practice mode.", ModuleCategory::Shortcuts, "Q"},
         {"uncomplete-level", "Uncomplete Level", "Safe local uncomplete action.", ModuleCategory::Shortcuts, "Q,G"},
         {"view-delete-saved-data", "View/Delete Saved Data", "Safe local saved-data controls.", ModuleCategory::Shortcuts, "G"},
+        {"replay-engine", "Replay Engine", "Record and replay local gameplay inputs.", ModuleCategory::System, "Q,E,G"},
+        {"macro-editor", "Macro Editor", "Edit and merge local gameplay macros.", ModuleCategory::System, "E,G,Q"},
+        {"recorder", "Recorder", "Enable local gameplay recording controls.", ModuleCategory::System, "E,G"},
+        {"variables-editor", "Variables Editor", "Manage local label variables.", ModuleCategory::System, "G"},
+        {"theme-editor", "Theme Editor", "Customize Geode-native menu theme.", ModuleCategory::System, "G,E"},
+        {"autoranges", "AutoRanges", "Manage local range activation.", ModuleCategory::System, "Q"},
+        {"icon-effects", "Icon Effects", "Enable local icon visual effects.", ModuleCategory::System, "Q"},
+        {"custom-rewards", "Custom Rewards", "Manage local reward UI configuration.", ModuleCategory::System, "Q"},
+        {"config-profiles", "Config Profiles", "Save, load and delete local profiles.", ModuleCategory::System, "Q"},
+        {"keybind-manager", "Keybind Manager", "Manage per-module keybinds.", ModuleCategory::System, "Q,E,G"},
+        {"extension-api", "Extension API", "Expose local module registration API.", ModuleCategory::System, "Q"},
+        {"localisation", "Localisation", "Enable local language selection.", ModuleCategory::System, "Q"},
+        {"icon-kit-extras", "Icon Kit Extras", "Enable local profile/icon kit extras.", ModuleCategory::System, "Q"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{
@@ -145,5 +158,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v1.0.1 loaded (GD 2.2091)");
+    log::info("67676767 v1.1.0 loaded (GD 2.2091)");
 }
