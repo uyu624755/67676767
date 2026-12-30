@@ -60,20 +60,6 @@ class $modify(MoreBaseGameLayer, GJBaseGameLayer) {
 };
 
 class $modify(MoreAudioEngine, FMODAudioEngine) {
-    void update(float dt) {
-        auto mod = Mod::get();
-        float pitch = 1.f;
-        if (mod->hasSetting("pitch-shifter")) pitch *= mod->getSettingValue<float>("pitch-shifter");
-        if (mod->hasSetting("audio-speed")) pitch *= mod->getSettingValue<float>("audio-speed");
-        if (mod->getSettingValue<bool>("sync-audio-speed") && mod->hasSetting("speedhack")) {
-            pitch *= mod->getSettingValue<float>("speedhack");
-        }
-        if (pitch < 0.05f) pitch = 0.05f;
-        if (pitch > 4.f) pitch = 4.f;
-        this->m_pitch = pitch;
-        FMODAudioEngine::update(dt);
-    }
-
     int playEffect(std::string path) {
         if (Mod::get()->getSettingValue<bool>("mute-level-sfx") && PlayLayer::get()) return -1;
         return FMODAudioEngine::playEffect(path);
@@ -95,3 +81,20 @@ class $modify(MoreAppDelegate, AppDelegate) {
         }
     }
 };
+
+$execute {
+    auto refreshAudioState = []() {
+        auto mod = Mod::get();
+        float pitch = 1.f;
+        if (mod->hasSetting("pitch-shifter")) pitch *= mod->getSettingValue<float>("pitch-shifter");
+        if (mod->hasSetting("audio-speed")) pitch *= mod->getSettingValue<float>("audio-speed");
+        if (mod->getSettingValue<bool>("sync-audio-speed") && mod->hasSetting("speedhack")) {
+            pitch *= mod->getSettingValue<float>("speedhack");
+        }
+        mod->setSavedValue("67676767_audio_pitch", pitch);
+    };
+    listenForSettingChanges<float>("pitch-shifter", [refreshAudioState](float) { refreshAudioState(); });
+    listenForSettingChanges<float>("audio-speed", [refreshAudioState](float) { refreshAudioState(); });
+    listenForSettingChanges<float>("speedhack", [refreshAudioState](float) { refreshAudioState(); });
+    listenForSettingChanges<bool>("sync-audio-speed", [refreshAudioState](bool) { refreshAudioState(); });
+}
