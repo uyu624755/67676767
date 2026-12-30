@@ -8,7 +8,7 @@
     },
     "id": "uyu624755.67676767",
     "name": "67676767",
-    "version": "v1.3.7",
+    "version": "v1.4.0",
     "developer": "uyu624755",
     "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
     "tags": [
@@ -1055,6 +1055,13 @@
             "type": "bool",
             "default": false,
             "category": "gameplay"
+        },
+        "no-gravity-effect": {
+            "name": "No Gravity Effect",
+            "description": "Disables the gravity flip visual effect.",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
         }
     }
 }
