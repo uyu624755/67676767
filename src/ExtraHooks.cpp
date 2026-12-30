@@ -31,10 +31,6 @@ class $modify(ExtraPlayerObject, PlayerObject) {
         PlayerObject::spawnCircle();
     }
 
-    void spawnCircle2() {
-        if (Mod::get()->getSettingValue<bool>("no-respawn-blink")) return;
-        PlayerObject::spawnCircle2();
-    }
 };
 
 class $modify(ExtraInvisibleGameObject, GameObject) {
