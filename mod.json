@@ -1062,6 +1062,13 @@
             "type": "bool",
             "default": false,
             "category": "cosmetic"
+        },
+        "disable-open-in-level": {
+            "name": "Disable Open In Level",
+            "description": "Prevents the overlay keybind from opening the menu during gameplay.",
+            "type": "bool",
+            "default": false,
+            "category": "interface"
         }
     }
 }

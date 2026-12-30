@@ -209,11 +209,10 @@ $execute {
 }
 
 class $modify(ExtrasPauseLayer, PauseLayer) {
-    bool init(bool unfocused) {
-        if (!PauseLayer::init(unfocused)) return false;
+    void customSetup() {
+        PauseLayer::customSetup();
         if (Mod::get()->getSettingValue<bool>("hide-pause-menu")) {
             this->setVisible(false);
         }
-        return true;
     }
 };

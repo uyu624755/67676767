@@ -1,4 +1,5 @@
 #include <Geode/Geode.hpp>
+#include <Geode/binding/PlayLayer.hpp>
 
 #include "FloatingButtonLayer.hpp"
 #include "MenuOverlay.hpp"
@@ -181,7 +182,9 @@ $on_mod(Loaded) {
     });
 
     listenForKeybindSettingPresses("open-menu-keybind", [](Keybind const&, bool down, bool repeat, double) {
-        if (down && !repeat) MenuOverlay::toggle();
+        if (!down || repeat) return;
+        if (Mod::get()->getSettingValue<bool>("disable-open-in-level") && PlayLayer::get()) return;
+        MenuOverlay::toggle();
     });
 
     listenForSettingChanges<bool>("show-floating-button", [](bool show) {
