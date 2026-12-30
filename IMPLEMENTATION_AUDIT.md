@@ -26,3 +26,4 @@ No feature may be marked done without source hook evidence plus 6-target CI.
 - CRT-09/10 (hide-triggers, hide-editor-ui; editor trail hooks partial)
 - BYP-12 main-level-bypass
 - v1.5.0 fixes: instant-complete one-shot, removed non-hookable playEffectAsync/spawnCircle2, FMOD m_pitch dropped
+- v1.6.0: COS-10 no-orb-pulse, CRT-05 custom-object-limit (createObjectsFromString noLimit), CRT-12 reset-percent-on-save (LevelEditorLayer::saveLevel -> setNormalPercent(0)); CI run 52667097436 6 targets + Merge success.

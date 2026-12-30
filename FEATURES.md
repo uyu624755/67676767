@@ -174,7 +174,7 @@ Phase 0 progress notes (v0.2.0):
 | COS-07 | No Glow / No Shaders | Q,E | 3 | done |
 | COS-08 | No Circles / High Quality Circles | Q | 3 | done |
 | COS-09 | No Lightning / No Portal Lightning | Q,E | 3 | done |
-| COS-10 | No Orb Pulse / No Wave Pulse / Pulse Size | Q,G | 3 | removed |
+| COS-10 | No Orb Pulse / No Wave Pulse / Pulse Size | Q,G | 3 | done |
 | COS-11 | No Dash Fire / No Ship Fire / No Robot Fire / No Plat Jump Anim | Q,E,G | 3 | removed |
 | COS-12 | No Player Rotation | Q | 3 | done |
 | COS-13 | No Spider Teleport / No Spider Dash | Q,E | 3 | removed |
@@ -228,14 +228,14 @@ Phase 0 progress notes (v0.2.0):
 | CRT-02 | Level Edit | Q,E,G | 4 | removed |
 | CRT-03 | Copy Hack | Q,E | 4 | removed |
 | CRT-04 | No Copy Mark | Q,E | 4 | removed |
-| CRT-05 | Custom Object Limit Bypass / No Custom Obj Limit | Q,E | 4 | removed |
+| CRT-05 | Custom Object Limit Bypass / No Custom Obj Limit | Q,E | 4 | done |
 | CRT-06 | Slider Limit Bypass | Q,E | 4 | removed |
 | CRT-07 | No Zoom Limit / Free Scroll | Q,E | 4 | done |
 | CRT-08 | Hide UI (editor) | Q,E | 4 | removed |
 | CRT-09 | Hide Triggers | E | 4 | done |
 | CRT-10 | Editor Ghost Trail / Editor Wave Trail | Q,E | 4 | removed |
 | CRT-11 | Smooth Trail | Q,E | 4 | removed |
-| CRT-12 | Reset Percentage On Save / Reset Percent On Save | Q,E | 4 | removed |
+| CRT-12 | Reset Percentage On Save / Reset Percent On Save | Q,E | 4 | done |
 | CRT-13 | Toolbox Button Bypass | Q | 4 | removed |
 | CRT-14 | Custom Star Rating | Q | 4 | done |
 | CRT-15 | Default Song Bypass | E | 4 | done |
