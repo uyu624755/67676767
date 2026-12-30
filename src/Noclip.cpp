@@ -96,18 +96,25 @@ class $modify(NoclipPlayLayer, PlayLayer) {
         PlayLayer::destroyPlayer(player, object);
     }
 
+    float tryShowDeathMarkers(cocos2d::CCPoint const& position, int percent, bool newBest) {
+        if (Mod::get()->getSettingValue<bool>("no-death-markers")) return 0.f;
+        return PlayLayer::tryShowDeathMarkers(position, percent, newBest);
+    }
+
     void resetLevel() {
         if (m_fields->runMaxPercent > m_fields->bestRun) {
             m_fields->bestRun = m_fields->runMaxPercent;
             RuntimeStats::bestRun = m_fields->bestRun;
             Mod::get()->setSavedValue("67676767_best_run", m_fields->bestRun);
         }
-        auto prev = this->getCurrentPercent();
+        int attemptsBefore = static_cast<int>(this->m_attempts);
         PlayLayer::resetLevel();
+        if (Mod::get()->getSettingValue<bool>("freeze-attempts")) {
+            this->m_attempts = attemptsBefore;
+        }
         RuntimeStats::runStart = static_cast<double>(this->getCurrentPercent());
         m_fields->runMaxPercent = static_cast<double>(this->getCurrentPercent());
         RuntimeStats::runTime = 0.f;
-        (void)prev;
     }
 
     void levelComplete() {

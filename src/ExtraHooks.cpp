@@ -2,6 +2,7 @@
 #include <Geode/modify/PlayerObject.hpp>
 #include <Geode/modify/GameObject.hpp>
 #include <Geode/modify/EndLevelLayer.hpp>
+#include <Geode/modify/EditorUI.hpp>
 
 using namespace geode::prelude;
 
@@ -11,6 +12,13 @@ class $modify(ExtraPlayerObject, PlayerObject) {
             visible = true;
         }
         PlayerObject::setVisible(visible);
+    }
+
+    void setRotation(float rotation) {
+        if (Mod::get()->getSettingValue<bool>("no-player-rotation")) {
+            rotation = 0.f;
+        }
+        PlayerObject::setRotation(rotation);
     }
 };
 
@@ -25,5 +33,15 @@ class $modify(ExtraEndLevelLayer, EndLevelLayer) {
     void showLayer(bool instant) {
         if (Mod::get()->getSettingValue<bool>("fast-end-screen")) instant = true;
         EndLevelLayer::showLayer(instant);
+    }
+};
+
+class $modify(ExtraEditorUI, EditorUI) {
+    bool init(LevelEditorLayer* layer) {
+        if (!EditorUI::init(layer)) return false;
+        if (Mod::get()->getSettingValue<bool>("hide-editor-ui")) {
+            this->setVisible(false);
+        }
+        return true;
     }
 };
