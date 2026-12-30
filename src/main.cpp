@@ -160,6 +160,8 @@ $on_mod(Loaded) {
         {"restart-game", "Restart Game Shortcut", "Restart the game shortcut", ModuleCategory::Universal, "G"},
         {"auto-song-download", "Auto Song Download", "Allow automatic song downloads", ModuleCategory::Universal, "Q,E"},
         {"click-between-frames", "Click Between Frames", "Enable CBF-style input mode", ModuleCategory::Level, "Q,E,G"},
+        {"rainbow-labels", "Rainbow Labels", "Cycles HUD label colours.", ModuleCategory::Hud, "G"},
+        {"force-player-visibility", "Force Player Visibility", "Keeps the player icon visible.", ModuleCategory::Level, "Q"},
     };
     for (auto const& item : batch) {
         ModuleRegistry::get().add(Module{

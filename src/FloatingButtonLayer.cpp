@@ -95,7 +95,7 @@ bool FloatingButtonLayer::ccTouchBegan(cocos2d::CCTouch* touch, cocos2d::CCEvent
     if (!rect.containsPoint(local)) return false;
     m_dragging = true;
     m_moved = false;
-    m_touchOffset = {local.x - m_button->getPosition().x, local.y - m_button->getPosition().y};
+    m_touchOffset = cocos2d::CCPoint(local.x - m_button->getPosition().x, local.y - m_button->getPosition().y);
     return true;
 }
 

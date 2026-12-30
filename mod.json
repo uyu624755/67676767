@@ -1069,6 +1069,20 @@
             "type": "bool",
             "default": false,
             "category": "interface"
+        },
+        "rainbow-labels": {
+            "name": "Rainbow Labels",
+            "description": "Cycles HUD label colours.",
+            "type": "bool",
+            "default": false,
+            "category": "interface"
+        },
+        "force-player-visibility": {
+            "name": "Force Player Visibility",
+            "description": "Keeps the player icon visible.",
+            "type": "bool",
+            "default": false,
+            "category": "cosmetic"
         }
     }
 }

@@ -2,6 +2,8 @@
 #include <Geode/ui/Label.hpp>
 #include <Geode/binding/PlayLayer.hpp>
 
+#include <cmath>
+
 #include "RuntimeStats.hpp"
 
 using namespace geode::prelude;
@@ -108,6 +110,19 @@ public:
         }
         if (mod->getSettingValue<bool>("cps-counter") || mod->getSettingValue<bool>("cps-counter-extra")) {
             addLine("CPS: " + std::to_string(mod->getSavedValue<int>("67676767_cps", 0)));
+        }
+
+        if (mod->getSettingValue<bool>("rainbow-labels")) {
+            float phase = m_elapsed * 2.5f;
+            cocos2d::ccColor3B color = {
+                static_cast<GLubyte>(127 + 127 * std::sin(phase)),
+                static_cast<GLubyte>(127 + 127 * std::sin(phase + 2.094f)),
+                static_cast<GLubyte>(127 + 127 * std::sin(phase + 4.188f)),
+            };
+            m_status->setColor(color);
+        }
+        else {
+            m_status->setColor({255, 255, 255});
         }
 
         m_status->setText(status);
