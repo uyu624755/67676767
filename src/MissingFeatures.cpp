@@ -19,6 +19,12 @@ class $modify(MoreGameplayPlayLayer, PlayLayer) {
         if (mod->getSettingValue<bool>("force-platformer") && this->m_levelSettings) {
             this->m_levelSettings->m_platformerMode = true;
         }
+        if (mod->getSettingValue<bool>("mini-cube") && this->m_levelSettings) {
+            this->m_levelSettings->m_startMini = true;
+        }
+        if (mod->getSettingValue<bool>("mirror-portal") && this->m_levelSettings) {
+            this->m_levelSettings->m_mirrorMode = true;
+        }
         if (mod->getSettingValue<bool>("random-seed")) {
             std::random_device rd;
             this->m_randomSeed =
