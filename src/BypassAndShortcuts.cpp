@@ -4,11 +4,17 @@
 using namespace geode::prelude;
 
 class $modify(BypassPlayLayer, PlayLayer) {
+    struct Fields {
+        bool completed = false;
+    };
+
     void postUpdate(float dt) {
-        if (Mod::get()->getSettingValue<bool>("instant-complete")) {
+        PlayLayer::postUpdate(dt);
+        if (Mod::get()->getSettingValue<bool>("instant-complete") &&
+            !m_fields->completed && this->m_player1 && !this->m_isPaused) {
+            m_fields->completed = true;
             this->levelComplete();
         }
-        PlayLayer::postUpdate(dt);
     }
 
     void togglePracticeMode(bool practiceMode) {

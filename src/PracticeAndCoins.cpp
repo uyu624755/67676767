@@ -20,7 +20,8 @@ class $modify(PracticeAndCoinsPlayLayer, PlayLayer) {
     }
 
     void postUpdate(float dt) {
-        if (Mod::get()->getSettingValue<bool>("always-show-coins") && this->m_coinArray) {
+        if ((Mod::get()->getSettingValue<bool>("always-show-coins") ||
+             Mod::get()->getSettingValue<bool>("coin-tracers")) && this->m_coinArray) {
             for (unsigned int i = 0; i < this->m_coinArray->count(); ++i) {
                 if (auto coin = static_cast<CCNode*>(this->m_coinArray->objectAtIndex(i))) {
                     coin->setVisible(true);

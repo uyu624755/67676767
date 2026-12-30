@@ -6,14 +6,21 @@
 #include <Geode/binding/FMODAudioEngine.hpp>
 
 #include <random>
+#include <chrono>
 
 using namespace geode::prelude;
 
 class $modify(MoreGameplayPlayLayer, PlayLayer) {
+    struct Fields {
+        std::chrono::steady_clock::time_point quitArmedAt{};
+        bool quitArmed = false;
+    };
+
     bool init(GJGameLevel* level, bool dontCreateObjects) {
         if (!PlayLayer::init(level, dontCreateObjects)) return false;
         auto mod = Mod::get();
-        if (mod->getSettingValue<bool>("auto-ldm") && this->m_level) {
+        if ((mod->getSettingValue<bool>("auto-ldm") || mod->getSettingValue<bool>("legacy-render")) &&
+            this->m_level) {
             this->m_level->m_lowDetailMode = true;
         }
         if (mod->getSettingValue<bool>("force-platformer") && this->m_levelSettings) {
@@ -40,6 +47,22 @@ class $modify(MoreGameplayPlayLayer, PlayLayer) {
             this->destroyPlayer(this->m_player1, nullptr);
         }
         PlayLayer::postUpdate(dt);
+    }
+
+    void onQuit() {
+        if (Mod::get()->getSettingValue<bool>("confirm-quit")) {
+            auto now = std::chrono::steady_clock::now();
+            if (!m_fields->quitArmed ||
+                std::chrono::duration_cast<std::chrono::seconds>(now - m_fields->quitArmedAt).count() > 3) {
+                m_fields->quitArmed = true;
+                m_fields->quitArmedAt = now;
+                if (auto alert = FLAlertLayer::create("Confirm Quit", "Press Quit again within 3 seconds to leave the level.", "OK")) {
+                    alert->show();
+                }
+                return;
+            }
+        }
+        PlayLayer::onQuit();
     }
 };
 

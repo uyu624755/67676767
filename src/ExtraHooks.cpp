@@ -20,6 +20,21 @@ class $modify(ExtraPlayerObject, PlayerObject) {
         }
         PlayerObject::setRotation(rotation);
     }
+
+    void playSpawnEffect() {
+        if (Mod::get()->getSettingValue<bool>("no-respawn-blink")) return;
+        PlayerObject::playSpawnEffect();
+    }
+
+    void spawnCircle() {
+        if (Mod::get()->getSettingValue<bool>("no-respawn-blink")) return;
+        PlayerObject::spawnCircle();
+    }
+
+    void spawnCircle2() {
+        if (Mod::get()->getSettingValue<bool>("no-respawn-blink")) return;
+        PlayerObject::spawnCircle2();
+    }
 };
 
 class $modify(ExtraInvisibleGameObject, GameObject) {
