@@ -190,6 +190,10 @@ class $modify(NoclipPlayLayer, PlayLayer) {
             if (this->m_player1 && this->m_player1->m_waveTrail) this->m_player1->m_waveTrail->setVisible(false);
             if (this->m_player2 && this->m_player2->m_waveTrail) this->m_player2->m_waveTrail->setVisible(false);
         }
+        if (mod->getSettingValue<bool>("solid-wave-trail")) {
+            if (this->m_player1 && this->m_player1->m_waveTrail) this->m_player1->m_waveTrail->m_isSolid = true;
+            if (this->m_player2 && this->m_player2->m_waveTrail) this->m_player2->m_waveTrail->m_isSolid = true;
+        }
 
         if (m_fields->saveTimer >= 0.25f) {
             m_fields->saveTimer = 0.f;

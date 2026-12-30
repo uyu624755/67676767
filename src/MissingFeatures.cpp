@@ -1,6 +1,11 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/PlayLayer.hpp>
+#include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/FMODAudioEngine.hpp>
+#include <Geode/modify/AppDelegate.hpp>
+#include <Geode/binding/FMODAudioEngine.hpp>
+
+#include <random>
 
 using namespace geode::prelude;
 
@@ -13,6 +18,11 @@ class $modify(MoreGameplayPlayLayer, PlayLayer) {
         }
         if (mod->getSettingValue<bool>("force-platformer") && this->m_levelSettings) {
             this->m_levelSettings->m_platformerMode = true;
+        }
+        if (mod->getSettingValue<bool>("random-seed")) {
+            std::random_device rd;
+            this->m_randomSeed =
+                (static_cast<uint64_t>(rd()) << 32) ^ static_cast<uint64_t>(rd());
         }
         return true;
     }
@@ -27,7 +37,37 @@ class $modify(MoreGameplayPlayLayer, PlayLayer) {
     }
 };
 
+class $modify(MoreBaseGameLayer, GJBaseGameLayer) {
+    struct Fields {
+        bool forwardingDual = false;
+    };
+
+    void handleButton(bool down, int button, bool isPlayer1) {
+        GJBaseGameLayer::handleButton(down, button, isPlayer1);
+        if (Mod::get()->getSettingValue<bool>("dual-clicks") && isPlayer1 &&
+            !m_fields->forwardingDual && this->m_player2) {
+            m_fields->forwardingDual = true;
+            GJBaseGameLayer::handleButton(down, button, false);
+            m_fields->forwardingDual = false;
+        }
+    }
+};
+
 class $modify(MoreAudioEngine, FMODAudioEngine) {
+    void update(float dt) {
+        auto mod = Mod::get();
+        float pitch = 1.f;
+        if (mod->hasSetting("pitch-shifter")) pitch *= mod->getSettingValue<float>("pitch-shifter");
+        if (mod->hasSetting("audio-speed")) pitch *= mod->getSettingValue<float>("audio-speed");
+        if (mod->getSettingValue<bool>("sync-audio-speed") && mod->hasSetting("speedhack")) {
+            pitch *= mod->getSettingValue<float>("speedhack");
+        }
+        if (pitch < 0.05f) pitch = 0.05f;
+        if (pitch > 4.f) pitch = 4.f;
+        this->m_pitch = pitch;
+        FMODAudioEngine::update(dt);
+    }
+
     int playEffect(std::string path) {
         if (Mod::get()->getSettingValue<bool>("mute-level-sfx") && PlayLayer::get()) return -1;
         return FMODAudioEngine::playEffect(path);
@@ -37,5 +77,15 @@ class $modify(MoreAudioEngine, FMODAudioEngine) {
         if (Mod::get()->getSettingValue<bool>("mute-level-sfx") && PlayLayer::get()) return -1;
         return FMODAudioEngine::playEffect(path, speed, unknown, volume);
     }
+};
 
+class $modify(MoreAppDelegate, AppDelegate) {
+    void applicationDidEnterBackground() {
+        AppDelegate::applicationDidEnterBackground();
+        if (Mod::get()->getSettingValue<bool>("pause-on-loss")) {
+            if (auto pl = PlayLayer::get()) {
+                if (!pl->m_isPaused) pl->pauseGame(false);
+            }
+        }
+    }
 };

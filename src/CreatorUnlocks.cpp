@@ -24,7 +24,9 @@ class $modify(CreatorGameManager, GameManager) {
                 return true;
             }
         }
-        if (mod->getSettingValue<bool>("unlock-main-levels") && std::string_view(key).starts_with("010")) {
+        if ((mod->getSettingValue<bool>("unlock-main-levels") ||
+             mod->getSettingValue<bool>("main-level-bypass")) &&
+            std::string_view(key).starts_with("010")) {
             return true;
         }
         return GameManager::getGameVariable(key);
