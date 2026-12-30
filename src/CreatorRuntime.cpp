@@ -39,4 +39,20 @@ class $modify(CreatorRuntimeEditorLayer, LevelEditorLayer) {
         }
         return LevelEditorLayer::createObjectsFromString(str, noUndo, noLimit);
     }
+
+    void postUpdate(float dt) {
+        auto mod = Mod::get();
+        if (this->m_player1) {
+            if (mod->getSettingValue<bool>("editor-wave-trail") && this->m_player1->m_waveTrail) {
+                this->m_player1->m_waveTrail->setVisible(true);
+            }
+            if (mod->getSettingValue<bool>("editor-ghost-trail") && this->m_player1->m_ghostTrail) {
+                this->m_player1->m_ghostTrail->setVisible(true);
+            }
+            if (mod->getSettingValue<bool>("smooth-trail") && this->m_player1->m_regularTrail) {
+                this->m_player1->m_regularTrail->setVisible(true);
+            }
+        }
+        LevelEditorLayer::postUpdate(dt);
+    }
 };

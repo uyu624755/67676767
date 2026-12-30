@@ -4,6 +4,7 @@
 #include <Geode/modify/FMODAudioEngine.hpp>
 #include <Geode/modify/AppDelegate.hpp>
 #include <Geode/binding/FMODAudioEngine.hpp>
+#include <Geode/binding/MusicDownloadManager.hpp>
 
 #include <random>
 #include <chrono>
@@ -37,6 +38,23 @@ class $modify(MoreGameplayPlayLayer, PlayLayer) {
             this->m_randomSeed =
                 (static_cast<uint64_t>(rd()) << 32) ^ static_cast<uint64_t>(rd());
         }
+        if (mod->getSettingValue<bool>("transparent-bg") ||
+            mod->getSettingValue<bool>("layout-mode")) {
+            this->m_bgEffectDisabled = true;
+        }
+        if (mod->getSettingValue<bool>("layout-mode") && this->m_level) {
+            this->m_level->m_lowDetailMode = true;
+        }
+        if (mod->getSettingValue<bool>("lock-cursor")) {
+            PlatformToolbox::toggleLockCursor(true);
+        }
+        if (mod->getSettingValue<bool>("auto-song-download") && this->m_level &&
+            this->m_level->m_songID > 0) {
+            auto mdm = MusicDownloadManager::sharedState();
+            if (mdm && !mdm->isSongDownloaded(this->m_level->m_songID)) {
+                mdm->downloadSong(this->m_level->m_songID);
+            }
+        }
         return true;
     }
 
@@ -61,6 +79,9 @@ class $modify(MoreGameplayPlayLayer, PlayLayer) {
                 }
                 return;
             }
+        }
+        if (Mod::get()->getSettingValue<bool>("lock-cursor")) {
+            PlatformToolbox::toggleLockCursor(false);
         }
         PlayLayer::onQuit();
     }
