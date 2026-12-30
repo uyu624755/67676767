@@ -38,7 +38,7 @@ Status legend: `todo` / `doing` / `done`.
 | MENU-07 | Config profiles (save/load/delete) | Q | 0 | removed |
 | MENU-08 | Direct toggle in overlay, synced with Geode mod settings | Q,E,G | 0 | done |
 | MENU-09 | Allow dragging / Smooth move button / Save position | Q | 0 | removed |
-| MENU-10 | Button scale, popup UI scale, UI size selection (up to 4K) | Q,G | 0 | removed |
+| MENU-10 | Button scale, popup UI scale, UI size selection (up to 4K) | Q,G | 0 | done |
 | MENU-11 | Blur background / Gradient BG colours / Extra theme settings | Q | 0 | removed |
 | MENU-12 | Hide button / Button visibility / Disable shortcuts / Disable open-in-level | Q | 0 | removed |
 | MENU-13 | Menu keybind + module shortcut keybinds (with modifiers, press/release) | Q,E,G | 0 | removed |
@@ -87,26 +87,26 @@ Phase 0 progress notes (v0.2.0):
 | LVL-15 | Auto Clicker | Q,E,G | 1 | removed |
 | LVL-16 | Jump Hack | Q,E,G | 1 | removed |
 | LVL-17 | Click Teleport | E | 1 | removed |
-| LVL-18 | Auto Kill | E | 1 | removed |
-| LVL-19 | Suicide | Q | 1 | removed |
-| LVL-20 | Dual Clicks | G | 1 | removed |
+| LVL-18 | Auto Kill | E | 1 | done |
+| LVL-19 | Suicide | Q | 1 | done |
+| LVL-20 | Dual Clicks | G | 1 | done |
 | LVL-21 | Straight Fly Bot | G | 1 | removed |
 | LVL-22 | Click Between Frames (CBF) + COS + CBS toggles | Q,E,G | 1 | removed |
-| LVL-23 | Force Platformer / All Modes Platformer / Plat Gamemodes | Q,E,G | 1 | removed |
-| LVL-24 | Freeze Attempts / Hide Attempts | Q,E,G | 1 | removed |
+| LVL-23 | Force Platformer / All Modes Platformer / Plat Gamemodes | Q,E,G | 1 | done |
+| LVL-24 | Freeze Attempts / Hide Attempts | Q,E,G | 1 | done |
 | LVL-25 | Auto Practice Mode | Q,E | 1 | done |
 | LVL-26 | Practice Fix | E,G | 1 | removed |
 | LVL-27 | Practice Coins | E | 1 | done |
 | LVL-28 | Practice Complete / 0% Practice Complete | Q,G,E(ZeroPercentPractice) | 1 | done |
 | LVL-29 | Checkpoint Fix | Q | 1 | done |
-| LVL-30 | Auto LDM | E,G | 1 | removed |
-| LVL-31 | Random Seed | E,G | 1 | removed |
+| LVL-30 | Auto LDM | E,G | 1 | done |
+| LVL-31 | Random Seed | E,G | 1 | done |
 | LVL-32 | Respawn Delay / Respawn Time | Q,E,G | 1 | removed |
 | LVL-33 | Stop Triggers On Death | Q,E | 1 | removed |
-| LVL-34 | Instant/No Mirror Portal | Q,E | 1 | removed |
+| LVL-34 | Instant/No Mirror Portal | Q,E | 1 | done |
 | LVL-35 | Gravity Arrow | Q | 1 | removed |
-| LVL-36 | Coin Tracers / Always Show Coins / Auto Collect+Pickup Coins | Q,E,G | 1 | removed |
-| LVL-37 | Fast End Screen / Hide Level Complete VFX | Q,E | 1 | removed |
+| LVL-36 | Coin Tracers / Always Show Coins / Auto Collect+Pickup Coins | Q,E,G | 1 | done |
+| LVL-37 | Fast End Screen / Hide Level Complete VFX | Q,E | 1 | done |
 | LVL-38 | Hide Pause Menu / Hide Pause Button / Pause During Complete / Pause Countdown | Q,E,G | 1 | removed |
 | LVL-39 | Legacy Reverse Physics | E | 1 | removed |
 | LVL-40 | Force Player Visibility | Q | 1 | removed |
@@ -119,16 +119,16 @@ Phase 0 progress notes (v0.2.0):
 | LVL-47 | Layout Mode (view level layout / default colours) | G | 1 | removed |
 | LVL-48 | Ship Copter | G | 1 | removed |
 | LVL-49 | Mini Cube Icon | G | 1 | removed |
-| LVL-50 | No Exit Dual Effect / No Dash Fire | G | 1 | removed |
+| LVL-50 | No Exit Dual Effect / No Dash Fire | G | 1 | done |
 | LVL-51 | Hide Practice Buttons | G | 1 | removed |
-| LVL-52 | No Death Markers | G | 1 | removed |
-| LVL-53 | Auto Disable Shake | G | 1 | removed |
+| LVL-52 | No Death Markers | G | 1 | done |
+| LVL-53 | Auto Disable Shake | G | 1 | done |
 | LVL-54 | Auto Deafen | G | 1 | removed |
 | LVL-55 | Auto Load Comments / Watch Last Replay | G | 1 | removed |
 | LVL-56 | Show Triggers | E | 1 | removed |
-| LVL-57 | Mute Level SFX / Mute Level Audio On Death / Mute Rewards SFX | E | 1 | removed |
+| LVL-57 | Mute Level SFX / Mute Level Audio On Death / Mute Rewards SFX | E | 1 | done |
 | LVL-58 | Match Label Fonts | E | 1 | removed |
-| LVL-59 | Legacy Render (low-end devices) | G | 1 | removed |
+| LVL-59 | Legacy Render (low-end devices) | G | 1 | done |
 | LVL-60 | Resume Timer / Process priority | G | 1 | removed |
 | LVL-61 | Pause Buffering Bypass / Playtest Zoom Bypass | E,G | 1 | removed |
 
@@ -140,18 +140,18 @@ Phase 0 progress notes (v0.2.0):
 |---|---|---|---|---|
 | HUD-01 | Label system: text labels, image labels, key checker | Q,G | 2 | removed |
 | HUD-02 | Label anchors, scale, opacity, rotation, colours, events, variables | Q,G | 2 | removed |
-| HUD-03 | FPS Counter label | G | 2 | removed |
+| HUD-03 | FPS Counter label | G | 2 | done |
 | HUD-04 | CPS Counter label (P1/P2/Both, colouring) | G | 2 | done |
-| HUD-05 | Noclip Accuracy label / Noclip Deaths label | Q,M,E,G | 2 | removed |
+| HUD-05 | Noclip Accuracy label / Noclip Deaths label | Q,M,E,G | 2 | done |
 | HUD-06 | Death Counter label | G | 2 | done |
-| HUD-07 | Session Time / Run Time label | G | 2 | removed |
-| HUD-08 | Best Run label (top 5, decimal, current level) | Q,G | 2 | removed |
-| HUD-09 | Progress label (customisable decimals) / Best Progress / Best Progress-Time | G | 2 | removed |
-| HUD-10 | Testmode label | G | 2 | removed |
-| HUD-11 | Cheat Indicator label | Q,G | 2 | removed |
+| HUD-07 | Session Time / Run Time label | G | 2 | done |
+| HUD-08 | Best Run label (top 5, decimal, current level) | Q,G | 2 | done |
+| HUD-09 | Progress label (customisable decimals) / Best Progress / Best Progress-Time | G | 2 | done |
+| HUD-10 | Testmode label | G | 2 | done |
+| HUD-11 | Cheat Indicator label | Q,G | 2 | done |
 | HUD-12 | Replay Engine State label | G | 2 | removed |
-| HUD-13 | Run Info label | G | 2 | removed |
-| HUD-14 | Rainbow label / text colour tags / per-label colours | G | 2 | removed |
+| HUD-13 | Run Info label | G | 2 | done |
+| HUD-14 | Rainbow label / text colour tags / per-label colours | G | 2 | done |
 | HUD-15 | Label variables (from Variables system) | G | 2 | removed |
 | HUD-16 | Label emoji support (WIP in ref) | G | 2 | removed |
 | HUD-17 | Endscreen stat label | Q | 2 | removed |
@@ -165,26 +165,26 @@ Phase 0 progress notes (v0.2.0):
 
 | ID | Feature | Source | Phase | Status |
 |---|---|---|---|---|
-| COS-01 | Solid Wave Trail | Q,E,G | 3 | removed |
+| COS-01 | Solid Wave Trail | Q,E,G | 3 | done |
 | COS-02 | Custom Wave Trail / Wave Trail Size | Q,E,G | 3 | removed |
-| COS-03 | No Wave Trail / Trail Cutting / Longer Trail / Force Trail / Force Ghost | Q | 3 | removed |
+| COS-03 | No Wave Trail / Trail Cutting / Longer Trail / Force Trail / Force Ghost | Q | 3 | done |
 | COS-04 | No Death Effect | Q,E,G | 3 | done |
-| COS-05 | No Respawn Flash / No Respawn Blink | Q,E | 3 | removed |
+| COS-05 | No Respawn Flash / No Respawn Blink | Q,E | 3 | done |
 | COS-06 | No Particles (Classic) / No Particles (Advanced) | Q,E | 3 | done |
-| COS-07 | No Glow / No Shaders | Q,E | 3 | removed |
+| COS-07 | No Glow / No Shaders | Q,E | 3 | done |
 | COS-08 | No Circles / High Quality Circles | Q | 3 | done |
 | COS-09 | No Lightning / No Portal Lightning | Q,E | 3 | done |
 | COS-10 | No Orb Pulse / No Wave Pulse / Pulse Size | Q,G | 3 | removed |
 | COS-11 | No Dash Fire / No Ship Fire / No Robot Fire / No Plat Jump Anim | Q,E,G | 3 | removed |
-| COS-12 | No Player Rotation | Q | 3 | removed |
+| COS-12 | No Player Rotation | Q | 3 | done |
 | COS-13 | No Spider Teleport / No Spider Dash | Q,E | 3 | removed |
 | COS-14 | No Vehicle Particles / No Ghost Trail / No Trail | E | 3 | done |
-| COS-15 | No Hide Trigger / No Platformer Jump Squish | E | 3 | removed |
-| COS-16 | No Gravity Effect / Disable Gravity Effect | G | 3 | removed |
+| COS-15 | No Hide Trigger / No Platformer Jump Squish | E | 3 | done |
+| COS-16 | No Gravity Effect / Disable Gravity Effect | G | 3 | done |
 | COS-17 | No Orb Scale / Disable Orb Scale | G | 3 | removed |
 | COS-18 | No Camera Shake | Q,G | 3 | done |
 | COS-19 | No Currency Reward Layer | Q | 3 | removed |
-| COS-20 | No Invisible Objects | Q | 3 | removed |
+| COS-20 | No Invisible Objects | Q | 3 | done |
 | COS-21 | No Trail Blending | Q | 3 | removed |
 | COS-22 | High FPS Rotation | Q | 3 | removed |
 | COS-23 | Hide Percentage After Complete | Q | 3 | removed |
@@ -232,7 +232,7 @@ Phase 0 progress notes (v0.2.0):
 | CRT-06 | Slider Limit Bypass | Q,E | 4 | removed |
 | CRT-07 | No Zoom Limit / Free Scroll | Q,E | 4 | done |
 | CRT-08 | Hide UI (editor) | Q,E | 4 | removed |
-| CRT-09 | Hide Triggers | E | 4 | removed |
+| CRT-09 | Hide Triggers | E | 4 | done |
 | CRT-10 | Editor Ghost Trail / Editor Wave Trail | Q,E | 4 | removed |
 | CRT-11 | Smooth Trail | Q,E | 4 | removed |
 | CRT-12 | Reset Percentage On Save / Reset Percent On Save | Q,E | 4 | removed |
@@ -260,7 +260,7 @@ Phase 0 progress notes (v0.2.0):
 | BYP-09 | Unlock Main Levels | E | 5 | done |
 | BYP-10 | Unlock Shops | E | 5 | done |
 | BYP-11 | Unlock Vaults | E | 5 | done |
-| BYP-12 | Main Levels Bypass (incl. The Tower) | Q,G | 5 | removed |
+| BYP-12 | Main Levels Bypass (incl. The Tower) | Q,G | 5 | done |
 | BYP-13 | Anti-cheat bypass (client-side only, refs' approach) | Q(ref API),E,G | 5 | removed |
 | BYP-14 | Music Unlocker | Q,E | 5 | removed |
 | SC-01 | Back Button | Q | 5 | removed |
