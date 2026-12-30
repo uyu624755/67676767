@@ -25,4 +25,18 @@ class $modify(CreatorRuntimeEditorLayer, LevelEditorLayer) {
         }
         return true;
     }
+
+    bool saveLevel() {
+        if (Mod::get()->getSettingValue<bool>("reset-percent-on-save") && this->m_level) {
+            this->m_level->setNormalPercent(0);
+        }
+        return LevelEditorLayer::saveLevel();
+    }
+
+    cocos2d::CCArray* createObjectsFromString(std::string const& str, bool noUndo, bool noLimit) {
+        if (Mod::get()->getSettingValue<bool>("custom-object-limit")) {
+            noLimit = true;
+        }
+        return LevelEditorLayer::createObjectsFromString(str, noUndo, noLimit);
+    }
 };

@@ -15,7 +15,8 @@ class $modify(VerifiedGameplayBatch, PlayLayer) {
     }
 
     void circleWaveWillBeRemoved(CCCircleWave* circleWave) {
-        if (Mod::get()->getSettingValue<bool>("no-circles")) {
+        if (Mod::get()->getSettingValue<bool>("no-circles") ||
+            Mod::get()->getSettingValue<bool>("no-orb-pulse")) {
             if (circleWave) circleWave->removeFromParentAndCleanup(true);
             return;
         }
