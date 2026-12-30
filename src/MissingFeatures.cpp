@@ -38,8 +38,4 @@ class $modify(MoreAudioEngine, FMODAudioEngine) {
         return FMODAudioEngine::playEffect(path, speed, unknown, volume);
     }
 
-    int playEffectAsync(std::string path) {
-        if (Mod::get()->getSettingValue<bool>("mute-level-sfx") && PlayLayer::get()) return -1;
-        return FMODAudioEngine::playEffectAsync(path);
-    }
 };

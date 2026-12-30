@@ -22,6 +22,20 @@ class $modify(ExtraPlayerObject, PlayerObject) {
     }
 };
 
+class $modify(ExtraInvisibleGameObject, GameObject) {
+    void setVisible(bool visible) {
+        if (Mod::get()->getSettingValue<bool>("no-invisible-objects") &&
+            this->m_isInvisible) {
+            visible = true;
+        }
+        if (Mod::get()->getSettingValue<bool>("hide-triggers") &&
+            this->m_isTrigger) {
+            visible = false;
+        }
+        GameObject::setVisible(visible);
+    }
+};
+
 class $modify(NoGlowGameObject, GameObject) {
     void setGlowColor(cocos2d::ccColor3B const& color) {
         if (Mod::get()->getSettingValue<bool>("no-glow")) return;

@@ -40,7 +40,8 @@ class $modify(CosmeticPlayLayer, PlayLayer) {
     }
 
     void shakeCamera(float duration, float strength, float interval) {
-        if (Mod::get()->getSettingValue<bool>("no-camera-shake")) {
+        if (Mod::get()->getSettingValue<bool>("no-camera-shake") ||
+            Mod::get()->getSettingValue<bool>("auto-disable-shake")) {
             return;
         }
         PlayLayer::shakeCamera(duration, strength, interval);

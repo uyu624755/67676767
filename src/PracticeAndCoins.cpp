@@ -28,7 +28,8 @@ class $modify(PracticeAndCoinsPlayLayer, PlayLayer) {
             }
         }
 
-        if (Mod::get()->getSettingValue<bool>("practice-coins") && this->m_isPracticeMode) {
+        if ((Mod::get()->getSettingValue<bool>("practice-coins") ||
+             Mod::get()->getSettingValue<bool>("practice-coins-extra")) && this->m_isPracticeMode) {
             Mod::get()->setSavedValue("67676767_practice_coins_active", true);
         }
 
