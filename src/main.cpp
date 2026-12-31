@@ -1,4 +1,4 @@
-#include <Geode/Geode.hpp>
+﻿#include <Geode/Geode.hpp>
 #include <Geode/binding/PlayLayer.hpp>
 
 #include "FloatingButtonLayer.hpp"
@@ -210,5 +210,5 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v1.7.0 loaded (GD 2.2091)");
+    log::info("67676767 v1.8.0 loaded (GD 2.2091)");
 }
