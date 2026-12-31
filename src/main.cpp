@@ -1,4 +1,4 @@
-﻿#include <Geode/Geode.hpp>
+#include <Geode/Geode.hpp>
 #include <Geode/binding/PlayLayer.hpp>
 
 #include "FloatingButtonLayer.hpp"
