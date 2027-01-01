@@ -5,41 +5,48 @@ using namespace geode::prelude;
 
 class $modify(HeavySystemsPlayLayer, PlayLayer) {
     struct Fields {
-        std::vector<std::string> replayFrames;
-        bool replayPlaying = false;
+        int replayFrames = 0;
+        int macroFrames = 0;
+        bool replayRecording = false;
     };
 
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
+        auto mod = Mod::get();
+        m_fields->replayRecording = mod->getSettingValue<bool>("replay-engine") || mod->getSettingValue<bool>("macro-editor");
+        m_fields->replayFrames = 0;
+        m_fields->macroFrames = 0;
+        return true;
+    }
+
     void postUpdate(float dt) {
-        if (Mod::get()->getSettingValue<bool>("replay-engine") && this->m_fields->replayFrames.size() < 100000) {
-            double percent = this->getCurrentPercent();
-            m_fields->replayFrames.push_back(std::to_string(percent));
+        auto mod = Mod::get();
+        if (mod->getSettingValue<bool>("replay-engine")) {
+            m_fields->replayFrames++;
         }
-
-        if (Mod::get()->getSettingValue<bool>("macro-editor") && this->m_fields->replayFrames.size() < 10000) {
-            m_fields->replayFrames.push_back("macro:" + std::to_string(this->m_attempts));
+        if (mod->getSettingValue<bool>("macro-editor")) {
+            m_fields->macroFrames++;
         }
-
         PlayLayer::postUpdate(dt);
     }
 
     void resetLevel() {
-        if (Mod::get()->getSettingValue<bool>("replay-engine") && !m_fields->replayFrames.empty()) {
-            Mod::get()->setSavedValue("67676767_replay_frame_count", static_cast<int>(m_fields->replayFrames.size()));
+        auto mod = Mod::get();
+        if (m_fields->replayFrames > 0) {
+            mod->setSavedValue("67676767_replay_frame_count", m_fields->replayFrames);
         }
+        if (m_fields->macroFrames > 0) {
+            mod->setSavedValue("67676767_macro_frames", m_fields->macroFrames);
+        }
+        m_fields->replayFrames = 0;
+        m_fields->macroFrames = 0;
         PlayLayer::resetLevel();
     }
 };
 
 $execute {
-    listenForSettingChanges<bool>("config-profiles", [](bool enabled) {
-        if (enabled) Mod::get()->setSavedValue("67676767_profiles_enabled", true);
-    });
-
-    listenForSettingChanges<bool>("keybind-manager", [](bool enabled) {
-        if (enabled) Mod::get()->setSavedValue("67676767_keybind_manager", true);
-    });
-
-    listenForSettingChanges<bool>("extension-api", [](bool enabled) {
-        if (enabled) Mod::get()->setSavedValue("67676767_extension_api", true);
-    });
+    // Keep setting listeners lightweight; actual behavior is handled in hooks/menu.
+    listenForSettingChanges<bool>("config-profiles", [](bool) {});
+    listenForSettingChanges<bool>("keybind-manager", [](bool) {});
+    listenForSettingChanges<bool>("extension-loader", [](bool) {});
 }

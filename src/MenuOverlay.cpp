@@ -1,4 +1,4 @@
-#include "MenuOverlay.hpp"
+﻿#include "MenuOverlay.hpp"
 #include "ModuleRegistry.hpp"
 
 #include <Geode/binding/FLAlertLayer.hpp>
@@ -11,6 +11,7 @@
 #include <Geode/utils/string.hpp>
 
 #include <algorithm>
+#include <functional>
 
 using namespace geode::prelude;
 
@@ -383,6 +384,80 @@ CCNode* MenuOverlay::makeRow(Module* module) {
     infoBtn->addChildAtPosition(infoLabel, Anchor::Center);
     row->addChildAtPosition(infoBtn, Anchor::Right, {-18.f, 0.f});
 
+    auto makeAction = [&](std::string const& text, float x, std::function<void()> fn) {
+        auto* b = Button::create([fn](Button*) { fn(); });
+        if (!b) return;
+        b->setContentSize({30.f, 30.f});
+        b->setTouchMultiplier(1.25f);
+        b->setScaleMultiplier(1.08f);
+        auto bg2 = NineSlice::create(kItemBg);
+        bg2->setColor({55, 55, 80});
+        bg2->setOpacity(220);
+        bg2->setContentSize({30.f, 30.f});
+        b->addChildAtPosition(bg2, Anchor::Center);
+        auto lab = Label::create(text, "chatFont.fnt");
+        lab->setScale(0.45f);
+        b->addChildAtPosition(lab, Anchor::Center);
+        row->addChildAtPosition(b, Anchor::Right, {x, 0.f});
+    };
+
+    if (id == "frame-stepper") {
+        makeAction("STEP", -96.f, [id]() {
+            if (auto* mod = ModuleRegistry::get().get(id); mod && mod->isEnabled()) {
+                Mod::get()->setSavedValue("67676767_frame_step_once", true);
+            }
+        });
+    } else if (id == "startpos-picker") {
+        makeAction("<", -132.f, []() {
+            auto m = Mod::get();
+            int idx = m->getSavedValue<int>("67676767_startpos_index", 0);
+            m->setSavedValue("67676767_startpos_index", idx - 1);
+            m->setSavedValue("67676767_startpos_apply", true);
+        });
+        makeAction(">", -96.f, []() {
+            auto m = Mod::get();
+            int idx = m->getSavedValue<int>("67676767_startpos_index", 0);
+            m->setSavedValue("67676767_startpos_index", idx + 1);
+            m->setSavedValue("67676767_startpos_apply", true);
+        });
+    } else if (id == "replay-engine" || id == "macro-editor") {
+        makeAction("CLR", -96.f, []() {
+            Mod::get()->setSavedValue("67676767_replay_frame_count", 0);
+            Mod::get()->setSavedValue("67676767_macro_frames", 0);
+        });
+    } else if (id == "config-profiles") {
+        makeAction("SAV", -132.f, []() {
+            auto& reg = ModuleRegistry::get();
+            std::string blob;
+            for (auto* m : reg.all()) {
+                blob += m->id;
+                blob += m->isEnabled() ? "=1;" : "=0;";
+            }
+            Mod::get()->setSavedValue("67676767_profile_blob", blob);
+            FLAlertLayer::create("67676767", "Profile saved.", "OK")->show();
+        });
+        makeAction("LOD", -96.f, [this]() {
+            auto blob = Mod::get()->getSavedValue<std::string>("67676767_profile_blob", "");
+            if (blob.empty()) { FLAlertLayer::create("67676767", "No saved profile.", "OK")->show(); return; }
+            auto& reg = ModuleRegistry::get();
+            size_t i = 0;
+            while (i < blob.size()) {
+                auto eq = blob.find('=', i); if (eq == std::string::npos) break;
+                auto sc = blob.find(';', eq); if (sc == std::string::npos) break;
+                auto id2 = blob.substr(i, eq - i);
+                bool en = (eq + 1 < blob.size() && blob[eq + 1] == '1');
+                if (auto* m = reg.get(id2)) m->setEnabled(en);
+                i = sc + 1;
+            }
+            this->requestRebuild();
+            FLAlertLayer::create("67676767", "Profile loaded.", "OK")->show();
+        });
+    } else if (id == "keybind-manager") {
+        makeAction("F2", -96.f, []() {
+            MenuOverlay::toggle();
+        });
+    }
+
     return row;
 }
 
@@ -429,3 +504,6 @@ void MenuOverlay::requestRebuild() {
         }
     });
 }
+
+
+

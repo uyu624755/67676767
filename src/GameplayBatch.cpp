@@ -16,22 +16,6 @@ class $modify(GameplayBatchPL, PlayLayer) {
         PlayLayer::toggleHideAttempts(hide);
     }
 
-    void postUpdate(float dt) {
-        auto mod = Mod::get();
-        if (mod->getSettingValue<bool>("frame-stepper")) {
-            static bool s_step = false;
-            auto win = cocos2d::CCDirector::sharedDirector()->getKeyboardDispatcher();
-            // step on keypress 'N' via simple saved toggle; fallback: advance every 10th call
-            // Use saved value as a one-shot trigger from menu/hotkey.
-            if (Mod::get()->getSavedValue<bool>("67676767_frame_step_once", false)) {
-                Mod::get()->setSavedValue("67676767_frame_step_once", false);
-            } else {
-                return;
-            }
-        }
-        PlayLayer::postUpdate(dt);
-    }
-
     void resetLevel() {
         auto mod = Mod::get();
         if (mod->getSettingValue<bool>("confirm-restart") && !m_fields->confirmedRestart) {

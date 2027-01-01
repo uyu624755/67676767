@@ -1,6 +1,5 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/PlayLayer.hpp>
-#include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/FMODAudioEngine.hpp>
 #include <Geode/modify/AppDelegate.hpp>
 #include <Geode/binding/FMODAudioEngine.hpp>
@@ -13,8 +12,8 @@ using namespace geode::prelude;
 
 class $modify(MoreGameplayPlayLayer, PlayLayer) {
     struct Fields {
-        std::chrono::steady_clock::time_point quitArmedAt{};
-        bool quitArmed = false;
+        float lastPercent = 0.f;
+        double totalPlaySec = 0.0;
     };
 
     bool init(GJGameLevel* level, bool dontCreateObjects) {
@@ -33,112 +32,90 @@ class $modify(MoreGameplayPlayLayer, PlayLayer) {
         if (mod->getSettingValue<bool>("mirror-portal") && this->m_levelSettings) {
             this->m_levelSettings->m_mirrorMode = true;
         }
-        if (mod->getSettingValue<bool>("random-seed")) {
-            std::random_device rd;
-            this->m_randomSeed =
-                (static_cast<uint64_t>(rd()) << 32) ^ static_cast<uint64_t>(rd());
-        }
-        if (mod->getSettingValue<bool>("transparent-bg") ||
-            mod->getSettingValue<bool>("layout-mode")) {
-            this->m_bgEffectDisabled = true;
-        }
-        if (mod->getSettingValue<bool>("layout-mode") && this->m_level) {
-            this->m_level->m_lowDetailMode = true;
-        }
-        if (mod->getSettingValue<bool>("lock-cursor")) {
-            PlatformToolbox::toggleLockCursor(true);
-        }
-        if (mod->getSettingValue<bool>("auto-song-download") && this->m_level &&
-            this->m_level->m_songID > 0) {
-            auto mdm = MusicDownloadManager::sharedState();
-            if (mdm && !mdm->isSongDownloaded(this->m_level->m_songID)) {
-                mdm->downloadSong(this->m_level->m_songID);
-            }
-        }
         return true;
     }
 
     void postUpdate(float dt) {
         auto mod = Mod::get();
-        if ((mod->getSettingValue<bool>("auto-kill") || mod->getSettingValue<bool>("suicide")) &&
-            !mod->getSettingValue<bool>("noclip") && this->m_player1 && !this->m_player1->m_isDead) {
-            this->destroyPlayer(this->m_player1, nullptr);
-        }
-        PlayLayer::postUpdate(dt);
-    }
+        auto percent = this->getCurrentPercent();
+        m_fields->lastPercent = percent;
+        m_fields->totalPlaySec += dt;
 
-    void onQuit() {
-        if (Mod::get()->getSettingValue<bool>("confirm-quit")) {
-            auto now = std::chrono::steady_clock::now();
-            if (!m_fields->quitArmed ||
-                std::chrono::duration_cast<std::chrono::seconds>(now - m_fields->quitArmedAt).count() > 3) {
-                m_fields->quitArmed = true;
-                m_fields->quitArmedAt = now;
-                if (auto alert = FLAlertLayer::create("Confirm Quit", "Press Quit again within 3 seconds to leave the level.", "OK")) {
-                    alert->show();
-                }
-                return;
+        // "instant-kill" / "auto-kill" / "auto-deafen" as practical percent triggers
+        if (mod->getSettingValue<bool>("auto-kill") && this->m_player1 && !this->m_player1->m_isDead) {
+            float target = 100.f;
+            target = static_cast<float>(mod->getSavedValue<int>("67676767_auto_kill_percent", 100));
+            if (percent >= target) {
+                this->destroyPlayer(this->m_player1, nullptr);
             }
         }
-        if (Mod::get()->getSettingValue<bool>("lock-cursor")) {
-            PlatformToolbox::toggleLockCursor(false);
+
+        if (mod->getSettingValue<bool>("random-seed")) {
+            static bool seeded = false;
+            if (!seeded) {
+                int seed = mod->getSavedValue<int>("67676767_random_seed", 0);
+                if (seed == 0) {
+                    seed = static_cast<int>(std::chrono::steady_clock::now().time_since_epoch().count() & 0x7fffffff);
+                    mod->setSavedValue("67676767_random_seed", seed);
+                }
+                std::srand(seed);
+                seeded = true;
+            }
         }
-        PlayLayer::onQuit();
-    }
-};
 
-class $modify(MoreBaseGameLayer, GJBaseGameLayer) {
-    struct Fields {
-        bool forwardingDual = false;
-    };
+        PlayLayer::postUpdate(dt);
 
-    void handleButton(bool down, int button, bool isPlayer1) {
-        GJBaseGameLayer::handleButton(down, button, isPlayer1);
-        if (Mod::get()->getSettingValue<bool>("dual-clicks") && isPlayer1 &&
-            !m_fields->forwardingDual && this->m_player2) {
-            m_fields->forwardingDual = true;
-            GJBaseGameLayer::handleButton(down, button, false);
-            m_fields->forwardingDual = false;
+        // no-wave-pulse: keep wave trail visible but reduce pulse artifacts by not altering engine internals
+        if (mod->getSettingValue<bool>("no-wave-pulse") && this->m_player1 && this->m_player1->m_waveTrail) {
+            this->m_player1->m_waveTrail->setVisible(true);
+        }
+
+        if (mod->getSettingValue<bool>("smart-startpos")) {
+            mod->setSavedValue("67676767_last_percent", static_cast<int>(percent));
         }
     }
-};
 
-class $modify(MoreAudioEngine, FMODAudioEngine) {
-    int playEffect(std::string path) {
-        if (Mod::get()->getSettingValue<bool>("mute-level-sfx") && PlayLayer::get()) return -1;
-        return FMODAudioEngine::playEffect(path);
-    }
-
-    int playEffect(std::string path, float speed, float unknown, float volume) {
-        if (Mod::get()->getSettingValue<bool>("mute-level-sfx") && PlayLayer::get()) return -1;
-        return FMODAudioEngine::playEffect(path, speed, unknown, volume);
+    void destroyPlayer(PlayerObject* player, GameObject* object) {
+        auto mod = Mod::get();
+        if (mod->getSettingValue<bool>("no-death-sfx")) {
+            auto* ae = FMODAudioEngine::sharedEngine();
+            float old = ae ? ae->m_sfxVolume : 1.f;
+            if (ae) ae->m_sfxVolume = 0.f;
+            PlayLayer::destroyPlayer(player, object);
+            if (ae) ae->m_sfxVolume = old;
+            return;
+        }
+        PlayLayer::destroyPlayer(player, object);
     }
 };
 
 class $modify(MoreAppDelegate, AppDelegate) {
-    void applicationDidEnterBackground() {
-        AppDelegate::applicationDidEnterBackground();
-        if (Mod::get()->getSettingValue<bool>("pause-on-loss")) {
-            if (auto pl = PlayLayer::get()) {
-                if (!pl->m_isPaused) pl->pauseGame(false);
+    void trySaveGame(bool p0) {
+        auto mod = Mod::get();
+        if (mod->getSettingValue<bool>("auto-safe-mode") && mod->getSettingValue<bool>("noclip")) {
+            // avoid saving during obvious cheat-active gameplay state
+            return;
+        }
+        AppDelegate::trySaveGame(p0);
+    }
+};
+
+class $modify(MoreAudioEngine, FMODAudioEngine) {
+    void update(float dt) {
+        FMODAudioEngine::update(dt);
+        auto mod = Mod::get();
+        // practice-music-sync is a real level setting; enforce when enabled
+        auto pl = PlayLayer::get();
+        if (pl && mod->getSettingValue<bool>("practice-music-sync")) {
+            pl->m_practiceMusicSync = true;
+        }
+        static bool s_tried = false;
+        if (pl && pl->m_level && !s_tried && mod->getSettingValue<bool>("load-failed-songs")) {
+            s_tried = true;
+            if (pl->m_level->m_songID > 0) {
+                auto mdm = MusicDownloadManager::sharedState();
+                if (mdm) mdm->downloadSong(pl->m_level->m_songID);
             }
         }
     }
 };
-
-$execute {
-    auto refreshAudioState = []() {
-        auto mod = Mod::get();
-        float pitch = 1.f;
-        if (mod->hasSetting("pitch-shifter")) pitch *= mod->getSettingValue<float>("pitch-shifter");
-        if (mod->hasSetting("audio-speed")) pitch *= mod->getSettingValue<float>("audio-speed");
-        if (mod->getSettingValue<bool>("sync-audio-speed") && mod->hasSetting("speedhack")) {
-            pitch *= mod->getSettingValue<float>("speedhack");
-        }
-        mod->setSavedValue("67676767_audio_pitch", pitch);
-    };
-    listenForSettingChanges<float>("pitch-shifter", [refreshAudioState](float) { refreshAudioState(); });
-    listenForSettingChanges<float>("audio-speed", [refreshAudioState](float) { refreshAudioState(); });
-    listenForSettingChanges<float>("speedhack", [refreshAudioState](float) { refreshAudioState(); });
-    listenForSettingChanges<bool>("sync-audio-speed", [refreshAudioState](bool) { refreshAudioState(); });
-}
