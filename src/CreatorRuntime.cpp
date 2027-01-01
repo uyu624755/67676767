@@ -11,12 +11,11 @@ class $modify(CreatorRuntimeEditorUI, EditorUI) {
         }
         EditorUI::updateZoom(zoom);
     }
-
 };
 
 class $modify(CreatorRuntimeEditorLayer, LevelEditorLayer) {
-    bool init(GJGameLevel* level, bool) {
-        if (!LevelEditorLayer::init(level, false)) return false;
+    bool init(GJGameLevel* level, bool noUI) {
+        if (!LevelEditorLayer::init(level, noUI)) return false;
         if (Mod::get()->getSettingValue<bool>("custom-star-rating") && level) {
             level->m_starsRequested = 10;
         }

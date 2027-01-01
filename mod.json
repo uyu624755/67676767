@@ -8,7 +8,7 @@
     },
     "id": "uyu624755.67676767",
     "name": "67676767",
-    "version": "v1.8.1",
+    "version": "v1.8.2",
     "developer": "uyu624755",
     "description": "All-in-one Geometry Dash mod menu: full feature clone of QOLMod, Mega Hack (public features), Eclipse and GDH.",
     "tags": [
@@ -1083,6 +1083,18 @@
             "type": "bool",
             "default": false,
             "category": "cosmetic"
+        },
+        "legacy-reverse-physics": {
+            "type": "bool",
+            "name": "Legacy Reverse Physics",
+            "description": "Skip gravity-reverse hook behavior to mimic legacy feel.",
+            "default": false
+        },
+        "no-portal-lightning": {
+            "type": "bool",
+            "name": "No Portal Lightning",
+            "description": "Disable portal lightning flash lines.",
+            "default": false
         }
     }
 }

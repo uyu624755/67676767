@@ -13,8 +13,13 @@ class $modify(BypassPlayLayer, PlayLayer) {
         if (Mod::get()->getSettingValue<bool>("instant-complete") &&
             !m_fields->completed && this->m_player1 && !this->m_isPaused) {
             m_fields->completed = true;
-            this->levelComplete();
+            this->playEndAnimationToPos(this->m_player1->getPosition());
         }
+    }
+
+    void resetLevel() {
+        m_fields->completed = false;
+        PlayLayer::resetLevel();
     }
 
     void togglePracticeMode(bool practiceMode) {
@@ -23,5 +28,4 @@ class $modify(BypassPlayLayer, PlayLayer) {
         }
         PlayLayer::togglePracticeMode(practiceMode);
     }
-
 };

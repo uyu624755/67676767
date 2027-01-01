@@ -146,6 +146,7 @@ $on_mod(Loaded) {
         {"no-wave-trail", "No Wave Trail", "Suppress wave trail", ModuleCategory::Cosmetic, "Q"},
         {"no-circles", "No Circles", "Suppress pulse circles", ModuleCategory::Cosmetic, "Q"},
         {"no-lightning", "No Lightning", "Suppress lightning effects", ModuleCategory::Cosmetic, "Q,E"},
+        {"no-portal-lightning", "No Portal Lightning", "Disable portal lightning flash lines.", ModuleCategory::Cosmetic, "Q,E,G"},
         {"no-invisible-objects", "No Invisible Objects", "Prevent invisible object rendering", ModuleCategory::Cosmetic, "Q"},
         {"hide-complete-percentage", "Hide Complete Percentage", "Hide percent after completion", ModuleCategory::Cosmetic, "Q"},
         {"transparent-bg", "Transparent Background", "Use transparent background", ModuleCategory::Cosmetic, "Q,E"},
@@ -210,5 +211,9 @@ $on_mod(Loaded) {
         FloatingButtonLayer::attachToScene(scene);
     }
 
-    log::info("67676767 v1.8.1 loaded (GD 2.2091)");
+    log::info("67676767 v1.8.2 loaded (GD 2.2091)");
 }
+
+
+
+
