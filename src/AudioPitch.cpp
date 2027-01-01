@@ -1,6 +1,7 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/FMODAudioEngine.hpp>
 #include <Geode/binding/PlayLayer.hpp>
+#include <fmod.hpp>
 
 using namespace geode::prelude;
 
@@ -19,7 +20,9 @@ class $modify(AudioPitchEngine, FMODAudioEngine) {
         static float s_last = 1.f;
         if (std::abs(pitch - s_last) > 0.001f) {
             s_last = pitch;
-            this->updateSystemPitch(pitch);
+            if (auto* group = this->m_globalChannel) {
+                group->setPitch(pitch);
+            }
         }
     }
 };
