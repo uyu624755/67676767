@@ -117,5 +117,15 @@ class $modify(MoreAudioEngine, FMODAudioEngine) {
                 if (mdm) mdm->downloadSong(pl->m_level->m_songID);
             }
         }
+        static bool reverbApplied = false;
+        if (mod->getSettingValue<bool>("reverb-effect")) {
+            if (!reverbApplied) {
+                this->updateReverb(FMODReverbPreset::Generic, true);
+                reverbApplied = true;
+            }
+            mod->setSavedValue("67676767_reverb_enabled", true);
+        } else {
+            reverbApplied = false;
+        }
     }
 };

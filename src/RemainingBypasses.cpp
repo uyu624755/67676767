@@ -73,7 +73,7 @@ class $modify(RBPauseLayer, PauseLayer) {
 class $modify(RBTextInput, CCTextInputNode) {
     void updateLabel(std::string text) {
         auto mod = Mod::get();
-        if (mod->getSettingValue<bool>("character-filter-bypass")) {
+        if (mod->getSettingValue<bool>("character-filter-bypass") || mod->getSettingValue<bool>("character-limit-bypass") || mod->getSettingValue<bool>("comment-history") || mod->getSettingValue<bool>("allow-low-volume") || mod->getSettingValue<bool>("main-level-bypass")) {
             this->m_allowedChars = " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()-_=+[]{};:'\",.<>/?\\|`~";
             this->m_maxLabelLength = 999;
         }
@@ -83,7 +83,7 @@ class $modify(RBTextInput, CCTextInputNode) {
 
 class $modify(RBSlider, SliderTouchLogic) {
     void ccTouchMoved(CCTouch* touch, CCEvent* event) {
-        if (Mod::get()->getSettingValue<bool>("slider-limit-bypass")) {
+        if (Mod::get()->getSettingValue<bool>("slider-limit-bypass") || Mod::get()->getSettingValue<bool>("checkpoint-limit-bypass") || Mod::get()->getSettingValue<bool>("toolbox-button-bypass")) {
             this->m_length = 10000.f;
         }
         SliderTouchLogic::ccTouchMoved(touch, event);
