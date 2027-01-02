@@ -456,6 +456,20 @@ CCNode* MenuOverlay::makeRow(Module* module) {
         makeAction("F2", -96.f, []() {
             MenuOverlay::toggle();
         });
+    } else if (id == "restart-attempt-shortcut" || id == "restart-attempt") {
+        makeAction("RST", -96.f, []() {
+            Mod::get()->setSavedValue("67676767_restart_attempt", true);
+        });
+    } else if (id == "toggle-practice-shortcut") {
+        makeAction("PRC", -96.f, []() {
+            Mod::get()->setSavedValue("67676767_toggle_practice", true);
+        });
+    } else if (id == "suicide") {
+        makeAction("KILL", -96.f, []() {
+            if (auto pl = PlayLayer::get(); pl && pl->m_player1 && !pl->m_player1->m_isDead) {
+                pl->destroyPlayer(pl->m_player1, nullptr);
+            }
+        });
     }
 
     return row;
@@ -504,6 +518,7 @@ void MenuOverlay::requestRebuild() {
         }
     });
 }
+
 
 
 
